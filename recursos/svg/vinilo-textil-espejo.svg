@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Comparación de un diseño y su reflejo horizontal</title>
+  <desc id="descripcion">Dos tarjetas muestran una composición con hoja y texto normal y reflejada horizontalmente.</desc>
+  <rect width="720" height="480" rx="28" fill="#f3f0e9"/>
+  <rect x="36" y="54" width="302" height="372" rx="24" fill="#fffdf8" stroke="#d8d2c8" stroke-width="3"/>
+  <rect x="382" y="54" width="302" height="372" rx="24" fill="#fffdf8" stroke="#d8d2c8" stroke-width="3"/>
+  <text x="187" y="102" fill="#26233d" font-family="sans-serif" font-size="21" font-weight="700" text-anchor="middle">Diseño original</text>
+  <text x="533" y="102" fill="#26233d" font-family="sans-serif" font-size="21" font-weight="700" text-anchor="middle">Copia reflejada</text>
+  <g transform="translate(69 150)">
+    <path d="M27 114c-8-53 19-87 78-97 6 56-22 89-78 97Z" fill="#5b4aa7"/>
+    <path d="M30 112c22-30 43-53 68-74" fill="none" stroke="#fffdf8" stroke-width="7" stroke-linecap="round"/>
+    <text x="105" y="190" fill="#26233d" font-family="sans-serif" font-size="32" font-weight="700" text-anchor="middle">IDEA</text>
+  </g>
+  <g transform="translate(651 150) scale(-1 1)">
+    <path d="M27 114c-8-53 19-87 78-97 6 56-22 89-78 97Z" fill="#147d74"/>
+    <path d="M30 112c22-30 43-53 68-74" fill="none" stroke="#fffdf8" stroke-width="7" stroke-linecap="round"/>
+    <text x="105" y="190" fill="#26233d" font-family="sans-serif" font-size="32" font-weight="700" text-anchor="middle">IDEA</text>
+  </g>
+  <text x="360" y="390" fill="#686477" font-family="sans-serif" font-size="18" text-anchor="middle">La copia se refleja para comparar; no se aplica físicamente.</text>
+</svg>

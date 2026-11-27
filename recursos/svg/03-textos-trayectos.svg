@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Texto y trayecto</title>
+  <desc id="desc">Comparación didáctica entre un objeto de texto y una forma vectorial dibujada con nodos.</desc>
+  <rect width="640" height="360" fill="#f3f5f8"/>
+  <text x="42" y="52" font-family="sans-serif" font-size="22" font-weight="700" fill="#18324a">Dos objetos vectoriales</text>
+  <rect x="42" y="82" width="244" height="214" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
+  <rect x="354" y="82" width="244" height="214" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
+  <text x="72" y="145" font-family="sans-serif" font-size="17" font-weight="700" fill="#43556a">Texto editable</text>
+  <text x="72" y="218" font-family="sans-serif" font-size="48" font-weight="700" fill="#246b73">IDEA</text>
+  <text x="384" y="145" font-family="sans-serif" font-size="17" font-weight="700" fill="#43556a">Trayecto con nodos</text>
+  <path d="M400 236 C430 170 470 270 510 196 S566 210 574 174" fill="none" stroke="#8c4f86" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="400" cy="236" r="7" fill="#fff" stroke="#18324a" stroke-width="3"/>
+  <circle cx="510" cy="196" r="7" fill="#fff" stroke="#18324a" stroke-width="3"/>
+  <circle cx="574" cy="174" r="7" fill="#fff" stroke="#18324a" stroke-width="3"/>
+</svg>

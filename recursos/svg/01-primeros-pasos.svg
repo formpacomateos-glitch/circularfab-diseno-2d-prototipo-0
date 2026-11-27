@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Lienzo de práctica SVG</title>
+  <desc id="desc">Ilustración didáctica de un documento vectorial con un objeto seleccionable. No contiene medidas de fabricación.</desc>
+  <rect width="640" height="360" fill="#f3f5f8"/>
+  <rect x="44" y="34" width="552" height="292" rx="14" fill="#fff" stroke="#64748b" stroke-width="2"/>
+  <text x="72" y="76" font-family="sans-serif" font-size="21" font-weight="700" fill="#18324a">Tu documento vectorial</text>
+  <text x="72" y="105" font-family="sans-serif" font-size="15" fill="#43556a">El lienzo contiene objetos que puedes seleccionar y editar.</text>
+  <circle cx="210" cy="210" r="64" fill="#f4b942" stroke="#18324a" stroke-width="4"/>
+  <rect x="338" y="154" width="152" height="112" rx="14" fill="#82c7c1" stroke="#18324a" stroke-width="4"/>
+  <path d="M224 210h-28m14-14v28" stroke="#18324a" stroke-width="4" stroke-linecap="round"/>
+  <text x="180" y="302" font-family="sans-serif" font-size="15" fill="#43556a">Objeto vectorial</text>
+  <text x="363" y="302" font-family="sans-serif" font-size="15" fill="#43556a">Forma editable</text>
+</svg>

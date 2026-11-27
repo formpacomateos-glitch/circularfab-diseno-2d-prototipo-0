@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diseñar siluetas, contornos y plantillas · Práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 2 · Actividad práctica 4 de 5</span></span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la experiencia">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos PNG y SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Actividad práctica 4 de 5</span>
+    <section class="cf-panel">
+      <h1>Diseñar siluetas, contornos y plantillas para fabricación digital</h1>
+      <p><strong>Objetivo:</strong> organizar una composición vectorial con una forma exterior, un contorno y elementos interiores que puedas editar.</p>
+      <p><strong>Resultado esperado:</strong> un SVG de propuesta visual identificado para revisión técnica, no para fabricación directa.</p>
+    </section>
+
+    <ol>
+      <li><strong>Abre la plantilla SVG</strong> y usa <em>Guardar como</em> para trabajar sobre una copia editable.</li>
+      <li><strong>Identifica las partes.</strong> Selecciona la silueta exterior, el contorno interior y la forma decorativa. Comprueba que cada objeto puede editarse por separado.</li>
+      <li><strong>Duplica la silueta</strong> antes de probar una operación booleana. Ajusta el orden de apilado: en una diferencia, la forma situada arriba resta de la que está debajo.</li>
+      <li><strong>Prueba una diferencia o unión</strong> con formas duplicadas. Observa el cambio en el lienzo y deshazlo si no representa la idea. Conserva también la versión inicial.</li>
+      <li><strong>Añade una forma propia</strong> con las herramientas de dibujo o formas. Mantén sus componentes ordenados y usa nombres comprensibles en el panel de objetos si está disponible.</li>
+      <li><strong>Revisa el conjunto</strong> a tamaño de página y guarda la propuesta como SVG. No agregues dimensiones ni parámetros de máquina.</li>
+    </ol>
+
+    <figure class="cf-panel">
+      <img src="../../recursos/png/siluetas-plantillas.png" alt="Medallón hexagonal con contorno y estrella, como ejemplo de silueta y formas internas">
+      <figcaption>Ejemplo para distinguir silueta y elementos interiores. No es un plano ni una plantilla validada para fabricación.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/siluetas-plantillas.png" download>Descargar PNG de referencia</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/siluetas-plantillas.svg" download>Descargar plantilla SVG</a>
+      </div>
+    </figure>
+
+    <aside class="cf-alert cf-alert--warning">
+      El resultado de las operaciones se revisa como diseño digital. No incluye dimensiones, tolerancias, materiales ni parámetros de maquinaria; cualquier aplicación física corresponde a revisión del personal técnico habilitado.
+    </aside>
+
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de continuar:</legend>
+        <label><input type="checkbox"> He guardado una copia antes de probar operaciones booleanas.</label>
+        <label><input type="checkbox"> Puedo identificar la silueta, el contorno y las formas interiores.</label>
+        <label><input type="checkbox"> He conservado los objetos editables o una versión anterior para comparar.</label>
+        <label><input type="checkbox"> He identificado el SVG como propuesta pendiente de revisión técnica.</label>
+      </fieldset>
+    </section>
+
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación de experiencias">
+      <a class="cf-button cf-button--secondary" href="../limpieza-vectores/index.html">← Anterior: limpiar vectores</a>
+      <a class="cf-button cf-button--primary" href="../reto-integrador/inicio.html">Siguiente: reto integrador →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

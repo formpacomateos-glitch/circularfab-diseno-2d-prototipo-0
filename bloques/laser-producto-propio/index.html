@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crea tu propio producto · Actividad práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html"><img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB"><span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 4 · Actividad práctica 5 de 5</span></span></a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la actividad práctica">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false"><span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span></button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Experiencia 4 · Actividad práctica 5 de 5</span>
+    <section class="cf-panel">
+      <h1>Crea tu propio producto</h1>
+      <p><strong>Reto integrador:</strong> diseña un objeto sencillo que responda a una necesidad elegida por ti y reúne las decisiones necesarias para pedir una revisión técnica.</p>
+    </section>
+    <ol>
+      <li><strong>Define la necesidad.</strong> Escribe quién usaría el objeto, qué problema resuelve y qué partes debe tener. El ejemplo descargable es un organizador de cable; puedes proponer otro producto.</li>
+      <li><strong>Haz un boceto y declara dimensiones.</strong> Pasa la propuesta a Inkscape, usa milímetros y trabaja a escala digital 1:1 respecto a las dimensiones que declares.</li>
+      <li><strong>Construye la geometría.</strong> Revisa que los contornos estén cerrados, elimina duplicados y organiza por separado el contorno y los detalles visuales.</li>
+      <li><strong>Revisa casos especiales.</strong> Si hay letras caladas, considera puentes de unión. Si hay piezas que encajan, registra la holgura como hipótesis y deja su tolerancia pendiente de validación local.</li>
+      <li><strong>Entrega una propuesta editable.</strong> Guarda el SVG y añade una lista breve de decisiones, dudas y aspectos que debe revisar el personal técnico.</li>
+    </ol>
+    <figure class="cf-panel">
+      <img src="../../recursos/svg/laser-producto-propio.svg" alt="Ejemplo de un organizador de cable digital con contorno y detalles diferenciados">
+      <figcaption>Este ejemplo sirve para analizar la organización del dibujo; no se ha probado como producto físico.</figcaption>
+      <a class="cf-button cf-button--secondary" href="../../recursos/svg/laser-producto-propio.svg" download>Descargar ejemplo SVG</a>
+    </figure>
+    <section class="cf-panel">
+      <h2>Comprobación final</h2>
+      <fieldset>
+        <legend>Antes de cerrar la actividad práctica:</legend>
+        <label><input type="checkbox"> El SVG es editable y declara dimensiones en milímetros.</label>
+        <label><input type="checkbox"> Los contornos están cerrados y no quedan líneas duplicadas.</label>
+        <label><input type="checkbox"> Las capas de contorno y detalles se distinguen con nombres claros.</label>
+        <label><input type="checkbox"> Los puentes y las tolerancias que correspondan están identificados para revisión.</label>
+        <label><input type="checkbox"> No he presentado el diseño como validado ni listo para fabricar.</label>
+      </fieldset>
+    </section>
+    <aside class="cf-alert cf-alert--warning">El personal técnico habilitado determina las condiciones de cualquier uso físico. Esta actividad no incluye operación, calibración ni mantenimiento de maquinaria.</aside>
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación entre actividades prácticas">
+      <a class="cf-button cf-button--secondary" href="../laser-piezas-encajables/inicio.html">← Actividad anterior: piezas encajables</a>
+      <a class="cf-button cf-button--primary" href="../../inicio.html">Volver a Experiencias →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

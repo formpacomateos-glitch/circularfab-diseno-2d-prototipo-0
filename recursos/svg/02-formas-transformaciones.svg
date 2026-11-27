@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Formas y transformaciones</title>
+  <desc id="desc">Tres objetos vectoriales independientes ilustran movimiento, giro, cambio de tamaño y alineación.</desc>
+  <rect width="640" height="360" fill="#f3f5f8"/>
+  <text x="40" y="54" font-family="sans-serif" font-size="22" font-weight="700" fill="#18324a">Transforma cada objeto</text>
+  <rect x="72" y="116" width="132" height="112" rx="12" fill="#82c7c1" stroke="#18324a" stroke-width="4"/>
+  <circle cx="318" cy="172" r="60" fill="#f4b942" stroke="#18324a" stroke-width="4"/>
+  <path d="M492 112 548 222h-112z" fill="#cf9bc9" stroke="#18324a" stroke-width="4"/>
+  <path d="M92 270h456" stroke="#64748b" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="74" y="314" font-family="sans-serif" font-size="15" fill="#43556a">Mover · escalar · girar · alinear</text>
+</svg>

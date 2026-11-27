@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="120mm" height="80mm" viewBox="0 0 120 80" role="img" aria-labelledby="title desc">
+  <title id="title">Placa personalizada con capas conceptuales</title>
+  <desc id="desc">Ejemplo editable con capas conceptuales para corte y grabado. Los colores solo distinguen grupos y no son instrucciones para maquinaria.</desc>
+  <g id="contorno-conceptual" inkscape:groupmode="layer" inkscape:label="Corte - propuesta para revisar">
+    <rect x="10" y="10" width="100" height="60" rx="8" fill="#f3f7fa" stroke="#185b78" stroke-width="1.2"/>
+  </g>
+  <g id="detalles-conceptuales" inkscape:groupmode="layer" inkscape:label="Grabado - propuesta para revisar">
+    <circle cx="60" cy="40" r="17" fill="#d9eaf0"/>
+    <path d="M60 22 64 34 77 34 67 42 71 55 60 47 49 55 53 42 43 34 56 34Z" fill="#277da1"/>
+    <circle cx="60" cy="40" r="4" fill="#f3f7fa"/>
+  </g>
+</svg>

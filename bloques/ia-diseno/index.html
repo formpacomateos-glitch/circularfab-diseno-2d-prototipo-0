@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diseñar con inteligencia artificial · Práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+  <script src="../../assets/js/copy-prompts.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 2 · Actividad práctica 1 de 5</span></span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la experiencia">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos PNG y SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Actividad práctica 1 de 5</span>
+    <section class="cf-panel">
+      <h1>Diseñar con inteligencia artificial</h1>
+      <p><strong>Objetivo:</strong> describir una idea visual en español, generar o elegir una imagen sencilla y evaluar si servirá como punto de partida para editar.</p>
+      <p><strong>Resultado esperado:</strong> un prompt y una imagen plana con formas claras. No necesitas una cuenta de IA para completar la práctica.</p>
+    </section>
+
+    <section class="cf-panel">
+      <h2>1. Prepara una idea visual</h2>
+      <p>Elige un motivo sencillo, como una planta, un animal imaginario o un objeto geométrico. Describe el tema, la composición, los colores y lo que no quieres que aparezca.</p>
+      <h3>Prompt inicial</h3>
+      <pre id="prompt-idea">Ilustración vectorial plana de un brote imaginario con dos hojas geométricas y un tallo corto. Vista frontal, composición centrada, formas cerradas y sencillas, alto contraste entre verde suave, amarillo y fondo blanco. Sin texto, letras, logotipos, marcas, degradados, sombras, textura ni marca de agua. Un solo motivo, bordes claros, sin elementos fuera del lienzo.</pre>
+      <button class="cf-button cf-button--secondary" type="button" data-copy-target="prompt-idea" data-copy-feedback="feedback-idea">Copiar prompt</button>
+      <p id="feedback-idea" aria-live="polite"></p>
+      <h3>Prompt para refinar</h3>
+      <pre id="prompt-refine">Conserva el mismo motivo y simplifica la imagen: usa menos formas, contornos limpios y colores planos. Mantén el fondo blanco y la composición centrada. No añadas texto, letras ni elementos nuevos.</pre>
+      <button class="cf-button cf-button--secondary" type="button" data-copy-target="prompt-refine" data-copy-feedback="feedback-refine">Copiar prompt de refinamiento</button>
+      <p id="feedback-refine" aria-live="polite"></p>
+    </section>
+
+    <ol>
+      <li><strong>Prueba un generador opcional.</strong> Microsoft Designer y Adobe Firefly anuncian opciones de acceso gratuito; pueden requerir cuenta y sus límites, disponibilidad y condiciones cambian. Consulta sus páginas oficiales antes de usarlos: <a href="https://www.microsoft.com/en-us/microsoft-365/microsoft-designer" target="_blank" rel="noopener noreferrer">Microsoft Designer</a> y <a href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener noreferrer">Adobe Firefly</a>.</li>
+      <li><strong>Si no tienes acceso, continúa sin IA.</strong> Descarga la imagen PNG original de esta práctica y úsala como tu imagen de partida.</li>
+      <li><strong>Compara las propuestas.</strong> Revisa si el motivo está centrado, tiene formas distinguibles y evita detalles que dificultarían la edición.</li>
+      <li><strong>Guarda la imagen elegida</strong> en tu carpeta de trabajo. Conserva también el prompt usado o anota qué cambiarías en la siguiente iteración.</li>
+    </ol>
+
+    <figure class="cf-panel">
+      <img src="../../recursos/png/ia-diseno.png" alt="Ilustración original de un brote geométrico de dos hojas">
+      <figcaption>Imagen de partida local para esta actividad; sirve como alternativa al generador y puede abrirse en Inkscape.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/ia-diseno.png" download>Descargar PNG de partida</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/ia-diseno.svg" download>Descargar ejemplo SVG editable</a>
+      </div>
+    </figure>
+
+    <aside class="cf-alert cf-alert--warning">
+      No incluyas datos personales ni imágenes identificables de otras personas en un servicio externo. Verifica sus términos, edad mínima, cuenta y límites vigentes. La IA es opcional; la imagen local permite realizar todos los pasos posteriores.
+    </aside>
+
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de continuar:</legend>
+        <label><input type="checkbox"> El prompt está en español y describe un motivo, composición y restricciones.</label>
+        <label><input type="checkbox"> La imagen seleccionada tiene formas reconocibles y un fondo simple.</label>
+        <label><input type="checkbox"> He guardado una copia local o descargado la imagen de partida.</label>
+        <label><input type="checkbox"> No he incluido información personal en un servicio de IA.</label>
+      </fieldset>
+    </section>
+
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación de experiencias">
+      <a class="cf-button cf-button--secondary" href="../../bloques/reto-llavero/inicio.html">← Experiencia 1</a>
+      <a class="cf-button cf-button--primary" href="../vectorizar-imagenes/inicio.html">Siguiente: vectorizar imágenes →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

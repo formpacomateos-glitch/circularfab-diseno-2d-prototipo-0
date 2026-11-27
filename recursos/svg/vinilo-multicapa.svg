@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Ejemplo de diseño en dos capas</title>
+  <desc id="descripcion">Dos formas de color se combinan en una insignia con marcas de registro coincidentes.</desc>
+  <rect width="720" height="480" rx="28" fill="#f3f0e9"/>
+  <rect x="54" y="56" width="612" height="368" rx="24" fill="#fffdf8" stroke="#d8d2c8" stroke-width="3"/>
+  <g fill="none" stroke="#26233d" stroke-width="4">
+    <path d="M104 120h46m-23-23v46M570 120h46m-23-23v46M104 360h46m-23-23v46M570 360h46m-23-23v46"/>
+  </g>
+  <path d="M360 126 470 190v112l-110 64-110-64V190Z" fill="#5b4aa7"/>
+  <path d="m360 169 73 42v72l-73 42-73-42v-72Z" fill="#f4b740"/>
+  <path d="m360 206 37 22v38l-37 22-37-22v-38Z" fill="#fffdf8"/>
+  <text x="360" y="398" fill="#686477" font-family="sans-serif" font-size="18" text-anchor="middle">Capas visuales y marcas alineadas en el mismo documento</text>
+</svg>

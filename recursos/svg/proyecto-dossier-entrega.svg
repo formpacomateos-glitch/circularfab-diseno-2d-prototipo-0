@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="150mm" height="100mm" viewBox="0 0 150 100">
+  <title>Portada del dossier de entrega</title>
+  <rect x="0" y="0" width="150" height="100" fill="#ffffff"/>
+  <g inkscape:groupmode="layer" inkscape:label="Portada" id="portada">
+    <rect x="0" y="0" width="150" height="22" fill="#10243a"/>
+    <rect x="0" y="0" width="6" height="22" fill="#4fbb75"/>
+    <text x="12" y="14" font-family="sans-serif" font-size="6.5" font-weight="bold" fill="#ffffff">PROPUESTA DE PROYECTO PERSONAL</text>
+    <text x="12" y="36" font-family="sans-serif" font-size="5" fill="#32855a">Título del proyecto</text>
+    <line x1="12" y1="40" x2="138" y2="40" stroke="#cbd5e1" stroke-width="0.4"/>
+    <text x="12" y="52" font-family="sans-serif" font-size="4" fill="#587082">Nombre o equipo · Centro · Fecha</text>
+    <line x1="12" y1="56" x2="138" y2="56" stroke="#cbd5e1" stroke-width="0.4"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Checklist" id="checklist">
+    <text x="12" y="68" font-family="sans-serif" font-size="4.2" font-weight="bold" fill="#1d4ed8">Archivos incluidos</text>
+    <text x="12" y="75" font-family="sans-serif" font-size="3.6" fill="#10243a">Ficha · SVG editable · PNG de vista previa · marcas de registro · checklist</text>
+    <text x="12" y="84" font-family="sans-serif" font-size="3.6" fill="#10243a">Exportaciones sugeridas: pendientes de validación técnica</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Notas" id="notas-entrega">
+    <text x="12" y="94" font-family="sans-serif" font-size="3.4" fill="#775400">Decisiones y dudas para revisión técnica:</text>
+    <line x1="74" y1="94" x2="138" y2="94" stroke="#cbd5e1" stroke-width="0.4"/>
+  </g>
+</svg>

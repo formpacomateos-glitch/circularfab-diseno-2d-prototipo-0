@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prepara un diseño invertido en negativo y espejo · Actividad práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html"><img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB"><span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 5 · Actividad práctica 2 de 3</span></span></a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la actividad práctica">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false"><span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span></button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Experiencia 5 · Actividad práctica 2 de 3</span>
+    <section class="cf-panel">
+      <h1>Prepara un diseño invertido en negativo y espejo</h1>
+      <p><strong>Reto:</strong> adapta una imagen de sujeto aislado para un soporte donde las zonas marcadas se ven claras o por el reverso, aplicando inversión a negativo y reflejo horizontal.</p>
+    </section>
+    <ol>
+      <li><strong>Aísla el sujeto principal.</strong> Parte de una imagen con fondo blanco o transparente (puedes usar la plantilla local o eliminar el fondo de una ilustración propia sin datos personales).</li>
+      <li><strong>Desatura y limpia bordes.</strong> Convierte la imagen a escala de grises y revisa que no queden restos de fondo alrededor del contorno.</li>
+      <li><strong>Invierte la polaridad tonal.</strong> En Inkscape aplica <em>Filtros → Color → Invertir</em> (o el equivalente en tu editor) para transformar luces en sombras y viceversa.</li>
+      <li><strong>Aplica reflejo horizontal (espejo).</strong> Selecciona el objeto y pulsa <code>H</code> para reflejarlo horizontalmente si se plantea un grabado por la cara trasera de un material transparente.</li>
+      <li><strong>Compara ambas versiones.</strong> Coloca el diseño original y la copia invertida en negativo y espejo lado a lado, comprueba el contraste y guarda la propuesta para revisión técnica.</li>
+    </ol>
+    <figure class="cf-panel">
+      <img src="../../recursos/png/fotograbado-espejo-negativo.png" alt="Motivo botánico asimétrico tramado tras inversión tonal a negativo y reflejo horizontal">
+      <figcaption>Ejemplo tramado en negativo y espejo horizontal. El sentido final del reflejo depende del montaje elegido y lo confirma el personal técnico.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/fotograbado-espejo-negativo.png" download>Descargar ejemplo PNG</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/fotograbado-espejo-negativo.svg" download>Descargar plantilla SVG</a>
+      </div>
+    </figure>
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de cerrar la actividad práctica:</legend>
+        <label><input type="checkbox"> El sujeto está aislado sin píxeles o halos residuales del fondo.</label>
+        <label><input type="checkbox"> La inversión a negativo muestra tonos claros y oscuros invertidos respecto al original.</label>
+        <label><input type="checkbox"> El reflejo horizontal (espejo) es comprobable comparando elementos asimétricos.</label>
+        <label><input type="checkbox"> He documentado para qué tipo de cara (frontal o reverso) se plantea la propuesta.</label>
+      </fieldset>
+    </section>
+    <aside class="cf-alert cf-alert--warning">Esta actividad trabaja únicamente la orientación y polaridad digital. No incluye ajustes de máquina ni validación de materiales.</aside>
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación entre actividades prácticas">
+      <a class="cf-button cf-button--secondary" href="../fotograbado-retrato-tramado/inicio.html">← Actividad anterior: escala de grises y tramado</a>
+      <a class="cf-button cf-button--primary" href="../fotograbado-placa-combinada/inicio.html">Siguiente actividad práctica →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

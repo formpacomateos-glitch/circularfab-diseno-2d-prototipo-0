@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Importar y vectorizar imágenes con Inkscape · Práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 2 · Actividad práctica 2 de 5</span></span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la experiencia">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos PNG y SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Actividad práctica 2 de 5</span>
+    <section class="cf-panel">
+      <h1>Importar y vectorizar imágenes con Inkscape</h1>
+      <p><strong>Objetivo:</strong> importar un PNG y convertir una copia en trazados que puedas seleccionar y editar.</p>
+      <p><strong>Resultado esperado:</strong> un SVG editable que conserva el PNG de origen para comparar.</p>
+    </section>
+
+    <ol>
+      <li><strong>Descarga la imagen de partida.</strong> También puedes usar una imagen propia sencilla que tengas permiso para utilizar. Conserva una copia del original.</li>
+      <li><strong>Abre Inkscape e importa el PNG.</strong> Usa <em>Archivo &gt; Importar</em> y acepta la opción de incrustar o enlazar; para esta práctica local, incrustar mantiene el recurso junto al documento.</li>
+      <li><strong>Abre la herramienta de trazado.</strong> Selecciona la imagen y busca <em>Trayecto &gt; Vectorizar mapa de bits</em> (el nombre o panel puede variar según la versión y el idioma).</li>
+      <li><strong>Prueba un trazado de una pasada.</strong> Para una imagen de alto contraste, empieza con el umbral de brillo. Previsualiza el resultado y ajusta solo lo necesario.</li>
+      <li><strong>Compara una alternativa de varias pasadas.</strong> Si tu versión lo ofrece, prueba el modo de colores con pocas pasadas. Observa si añade objetos separados o detalles que no necesitas; no hay un ajuste universal.</li>
+      <li><strong>Aplica y separa para comparar.</strong> Mueve el vector a un lado del PNG. Haz clic sobre cada uno y comprueba cuál es mapa de bits y cuál es trayecto editable.</li>
+      <li><strong>Guarda una copia SVG</strong> con ambos resultados o con la versión que quieras conservar. Mantén intacto el archivo de partida.</li>
+    </ol>
+
+    <figure class="cf-panel">
+      <img src="../../recursos/png/vectorizar-imagenes.png" alt="Imagen PNG de un cítrico geométrico con formas de color plano">
+      <figcaption>Ejemplo de alto contraste. El mapa de bits puede seguir viéndose igual que el vector; selecciona cada objeto para diferenciarlos.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/vectorizar-imagenes.png" download>Descargar PNG de partida</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/vectorizar-imagenes.svg" download>Descargar ejemplo SVG editable</a>
+      </div>
+    </figure>
+
+    <aside class="cf-alert cf-alert--warning">
+      Los nombres de menú y las opciones de vectorización cambian entre versiones. Si no encuentras el comando, consulta la ayuda de tu instalación de Inkscape; la actividad no depende de una versión concreta.
+    </aside>
+
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de continuar:</legend>
+        <label><input type="checkbox"> He conservado una copia del PNG original.</label>
+        <label><input type="checkbox"> Puedo seleccionar el PNG y el vector como objetos distintos.</label>
+        <label><input type="checkbox"> He comparado el resultado y guardado un archivo SVG editable.</label>
+        <label><input type="checkbox"> He anotado qué modo de trazado funcionó mejor para esta imagen.</label>
+      </fieldset>
+    </section>
+
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación de experiencias">
+      <a class="cf-button cf-button--secondary" href="../ia-diseno/index.html">← Anterior: diseñar una idea</a>
+      <a class="cf-button cf-button--primary" href="../limpieza-vectores/inicio.html">Siguiente: limpiar vectores →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

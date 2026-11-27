@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Textos y trayectos · Diseño 2D</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="inicio.html" aria-label="Inicio de la experiencia">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy">
+        <span class="cf-brand__title">Circular FAB</span>
+        <span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 1 · Actividad práctica 3 de 5</span>
+      </span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la experiencia">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span>
+      <span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Actividad práctica 3 de 5 · Personalización</span>
+    <section class="cf-panel">
+      <h1>Textos y trayectos</h1>
+      <p><strong>Objetivo práctico:</strong> combinar texto editable con una copia convertida a trayecto y dibujar una línea vectorial propia.</p>
+      <p><strong>Resultado esperado:</strong> un SVG que conserva texto editable y contiene trayectos seleccionables.</p>
+    </section>
+
+    <div>
+      <section class="cf-panel">
+        <h2>Qué vas a hacer</h2>
+        <ol>
+          <li><strong>Abre el SVG de práctica</strong> y guárdalo como una copia de trabajo.</li>
+          <li><strong>Escribe una palabra o tus iniciales</strong> con la herramienta de texto. Prueba otra familia tipográfica instalada si está disponible.</li>
+          <li><strong>Conserva una copia editable:</strong> duplica el texto y mueve la copia para poder comparar las dos versiones.</li>
+          <li><strong>Convierte solo la copia</strong> mediante «Trayecto &gt; Objeto a trayecto». El original sigue siendo texto; la copia pasa a estar definida por formas y nodos.</li>
+          <li><strong>Dibuja un trayecto sencillo</strong> con la herramienta Bézier: coloca varios nodos y termina la forma o línea. Selecciónalo con la herramienta de nodos y ajusta un punto.</li>
+          <li><strong>Guarda y compara</strong> el texto editable, la copia convertida y el trayecto que dibujaste.</li>
+        </ol>
+      </section>
+
+      <figure class="cf-panel">
+        <img src="../../recursos/svg/03-textos-trayectos.svg" alt="Comparativa original entre texto editable y una curva vectorial con nodos">
+        <figcaption>El diagrama distingue un objeto de texto de un trayecto. Es una ilustración vectorial, no una captura de Inkscape.</figcaption>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/03-textos-trayectos.svg" download>Descargar texto y trayecto SVG</a>
+      </figure>
+
+      <aside class="cf-alert cf-alert--info">
+        <strong>Idea clave:</strong> el texto editable facilita corregir palabras y fuente. Convertir una copia a trayecto permite modificar su forma, pero deja de comportarse como texto.
+      </aside>
+
+      <section class="cf-panel">
+        <h2>Comprobación final</h2>
+        <fieldset>
+          <legend>Revisa las dos versiones antes de continuar:</legend>
+          <label><input type="checkbox"> El original sigue siendo editable con la herramienta de texto.</label>
+          <label><input type="checkbox"> La copia convertida se puede seleccionar como trayecto.</label>
+          <label><input type="checkbox"> Mi línea o forma tiene nodos que puedo ajustar.</label>
+        </fieldset>
+      </section>
+
+      <nav class="cf-nav cf-nav--horizontal" aria-label="Continuar la experiencia">
+        <a class="cf-button cf-button--secondary" href="../formas-transformaciones/index.html">← Anterior: Formas y transformaciones</a>
+        <a class="cf-button cf-button--primary" href="../booleanas-nodos/inicio.html">Siguiente: Operaciones booleanas →</a>
+      </nav>
+    </div>
+  </main>
+  </div>
+</body>
+</html>

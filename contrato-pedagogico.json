@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "perfil_pedagogico": "PATHWAY_PRACTICO",
+  "publico": "Público general, incluidas personas que empiezan con Inkscape y no necesitan experiencia previa en diseño vectorial",
+  "duracion_minutos": 900,
+  "resultado_final": {
+    "descripcion": "Completar seis experiencias de diseño 2D con 25 actividades prácticas progresivas: fundamentos de Inkscape, ideación y vectorización, diseño digital para vinilo, preparación digital para corte y grabado láser, tratamiento digital de fotografías para grabado y un proyecto personal integrador; conservar archivos editables para revisión técnica.",
+    "criterios_exito": [
+      "Cada una de las cinco experiencias produce un resultado SVG editable o una modificación comprobable del archivo de práctica",
+      "La persona aplica formas y transformaciones, textos y trayectos, operaciones booleanas y edición de nodos en Inkscape",
+      "El reto final integra una silueta y detalles personalizados en un SVG digital sin presentarlo como validado para fabricación",
+      "Cada experiencia incluye instrucciones, un recurso visual, un resultado esperado y una comprobación final",
+      "El módulo 2 contiene cinco experiencias progresivas de ideación con IA opcional, vectorización, limpieza y diseño de plantillas digitales.",
+      "Cada experiencia del módulo 2 incluye instrucciones, un recurso visual y una comprobación final; los prompts son copiables y las imágenes de partida permiten trabajar sin un generador de IA.",
+      "El reto integrador conserva una versión editable en SVG y una previsualización PNG, sin presentarlas como validadas para fabricación.",
+      "Las herramientas de IA son opcionales; cualquier servicio externo se usa según sus términos y sin enviar datos personales.",
+      "La experiencia de vinilo incluye tres actividades de diseño vectorial: adhesivo monocromo, composición reflejada y composición multicapa.",
+      "Los recursos SVG de vinilo son originales, editables y se presentan solo como material didáctico pendiente de revisión técnica.",
+      "La estimaci?n total de 450 minutos es provisional y no representa un calendario de sesiones.",
+      "La experiencia de láser incluye cinco actividades: pieza, placa personalizada, figuras stencil, piezas encajables y producto propio.",
+      "Las actividades progresan en escala digital, contornos cerrados, líneas duplicadas, capas diferenciadas, puentes y tolerancias pendientes de validación.",
+      "Los cinco ejemplos SVG son originales y editables; no se presentan como archivos validados para fabricación.",
+      "La experiencia de fotograbado incluye tres actividades prácticas digitales: acondicionamiento y tramado, inversión en negativo y espejo, y placa combinada por capas.",
+      "Los recursos visuales y plantillas de fotograbado son originales y se presentan como material didáctico pendiente de revisión técnica, sin fijar parámetros de maquinaria.",
+      "La experiencia 6 permite elegir un proyecto propio; EcoTech es solo un ejemplo opcional entre varias posibilidades.",
+      "Cada participante define su reto, su alcance, sus materiales previstos y sus criterios de revisión en una ficha editable.",
+      "El diseño final se organiza en capas conceptuales claramente nombradas, sin fijar códigos ni parámetros de maquinaria.",
+      "El paquete de trabajo conserva SVG editable, previsualización PNG, marcas de registro y exportaciones sugeridas pendientes de validación.",
+      "La entrega final incluye una checklist, decisiones y dudas para revisión técnica, sin instrucciones de operación de maquinaria.",
+      "La duración contractual total de 900 minutos es provisional y no representa un calendario de sesiones."
+    ]
+  },
+  "evaluacion": {
+    "formal": false,
+    "certificacion_externa": null
+  },
+  "recorrido": {
+    "principal": [
+      {
+        "id": "primeros-pasos",
+        "titulo": "Primeros pasos con Inkscape",
+        "resultado_observable": "Un documento SVG propio guardado y vuelto a abrir en Inkscape",
+        "comprobacion": "Confirmar que el archivo se guarda con extensión SVG, vuelve a abrirse y conserva su objeto vectorial editable"
+      },
+      {
+        "id": "formas-transformaciones",
+        "titulo": "Formas y transformaciones",
+        "resultado_observable": "Una composición personal de formas geométricas movidas, duplicadas, escaladas, rotadas y alineadas",
+        "comprobacion": "Revisar en Inkscape que las formas se puedan seleccionar y editar por separado y que la alineación se haya realizado con las herramientas del programa"
+      },
+      {
+        "id": "textos-trayectos",
+        "titulo": "Textos y trayectos",
+        "resultado_observable": "Un SVG con texto editable, una copia convertida a trayecto y un trayecto dibujado por la persona",
+        "comprobacion": "Verificar que el texto original continúa editable y que la copia convertida y el trayecto se pueden seleccionar como objetos vectoriales"
+      },
+      {
+        "id": "booleanas-nodos",
+        "titulo": "Operaciones booleanas y edición de nodos",
+        "resultado_observable": "Una forma compuesta mediante operaciones booleanas y ajustada con la herramienta de nodos",
+        "comprobacion": "Inspeccionar el resultado en Inkscape y confirmar que la unión y la diferencia producen el contorno esperado"
+      },
+      {
+        "id": "reto-llavero",
+        "titulo": "Reto final: diseño de un llavero personalizado",
+        "resultado_observable": "Un diseño conceptual de llavero con silueta y detalles personalizados guardado como SVG editable",
+        "comprobacion": "Abrir el SVG, revisar su silueta, abertura y personalización, y confirmar que está identificado como diseño digital pendiente de revisión técnica, no como archivo listo para fabricar"
+      },
+      {
+        "id": "ia-diseno",
+        "titulo": "Diseñar con inteligencia artificial",
+        "resultado_observable": "Un prompt en español y una imagen plana seleccionada o refinada para usar como punto de partida del diseño.",
+        "comprobacion": "Revisar que el prompt describa concepto, estilo y restricciones visuales, y que la imagen se entienda sin depender de detalles pequeños."
+      },
+      {
+        "id": "vectorizar-imagenes",
+        "titulo": "Importar y vectorizar imágenes con Inkscape",
+        "resultado_observable": "Un SVG editable obtenido a partir de una imagen PNG de alto contraste, con el original conservado para comparar.",
+        "comprobacion": "Comprobar que se distingue el mapa de bits del trayecto y que el vector puede seleccionarse y editarse en Inkscape."
+      },
+      {
+        "id": "limpieza-vectores",
+        "titulo": "Limpiar y simplificar vectores",
+        "resultado_observable": "Una copia SVG revisada, con elementos no deseados retirados y una simplificación comparada con el original.",
+        "comprobacion": "Confirmar que los detalles conservados siguen legibles, los nodos son editables y la simplificación no deforma el diseño."
+      },
+      {
+        "id": "siluetas-plantillas",
+        "titulo": "Diseñar siluetas, contornos y plantillas para fabricación digital",
+        "resultado_observable": "Una composición vectorial editable de silueta, contorno y elementos de plantilla, identificada como propuesta para revisión técnica.",
+        "comprobacion": "Revisar visualmente el contorno, las formas internas y la organización de objetos; identificar el archivo como diseño didáctico no validado para fabricación."
+      },
+      {
+        "id": "reto-integrador",
+        "titulo": "Reto integrador: crear un diseño personalizado mediante IA e Inkscape",
+        "resultado_observable": "Un diseño personalizado con una imagen propia o de partida, vector editable y una previsualización PNG, guardado para revisión.",
+        "comprobacion": "Abrir los archivos, confirmar que el SVG conserva objetos editables y que el conjunto está marcado como pendiente de revisión técnica, no listo para fabricar."
+      },
+      {
+        "id": "vinilo-superficie",
+        "titulo": "Adhesivo monocromo para una superficie",
+        "resultado_observable": "Una propuesta SVG monocroma con formas vectoriales editables y un marco visual de referencia, identificada como pendiente de revisión técnica.",
+        "comprobacion": "Comprobar que el SVG se abre, que el texto convertido y las formas pueden seleccionarse, y que los detalles se contrastan con una ficha de material aprobada por el centro; no asumir umbrales universales.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-03-VINILO.docx",
+              "seccion": "6.1",
+              "edicion": "No indicada"
+            }
+          ]
+        }
+      },
+      {
+        "id": "vinilo-textil-espejo",
+        "titulo": "Diseño textil en espejo",
+        "resultado_observable": "Una composición vectorial personal y una copia reflejada horizontalmente para comparar, sin presentarla como lista para aplicación física.",
+        "comprobacion": "Comparar ambas versiones, confirmar la orientación reflejada y guardar el SVG editable para revisión técnica.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-03-VINILO.docx",
+              "seccion": "6.2",
+              "edicion": "No indicada"
+            }
+          ]
+        }
+      },
+      {
+        "id": "vinilo-multicapa",
+        "titulo": "Composición multicapa con marcas de registro",
+        "resultado_observable": "Dos capas vectoriales diferenciadas con marcas de registro coincidentes en el documento editable.",
+        "comprobacion": "Revisar la separación de capas, la coincidencia visual de las marcas y la conservación de una copia editable; cualquier aplicación física requiere revisión técnica.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-03-VINILO.docx",
+              "seccion": "6.3",
+              "edicion": "No indicada"
+            }
+          ]
+        }
+      },
+      {
+        "id": "laser-pieza-corte",
+        "titulo": "Diseña una pieza para corte láser",
+        "resultado_observable": "Un SVG editable a escala digital 1:1 con una silueta y contornos cerrados, identificado como propuesta pendiente de revisión técnica.",
+        "comprobacion": "Revisar las unidades en milímetros, la escala declarada, el cierre del contorno y la ausencia de líneas duplicadas; el personal técnico debe revisar cualquier uso físico.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-04-LASER.docx",
+              "secciones": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad definida en la autorización M8; la fuente M4 aporta conceptos y experiencias base."
+            }
+          ]
+        }
+      },
+      {
+        "id": "laser-placa-personalizada",
+        "titulo": "Combina corte y grabado en una placa personalizada",
+        "resultado_observable": "Una placa conceptual con contorno y detalles organizados en capas diferenciadas dentro de un SVG editable.",
+        "comprobacion": "Comprobar que las capas se identifican con nombres claros, que el contorno y los detalles se distinguen, y que no se han asignado parámetros de maquinaria.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-04-LASER.docx",
+              "secciones": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad definida en la autorización M8; la fuente M4 aporta conceptos y experiencias base."
+            }
+          ]
+        }
+      },
+      {
+        "id": "laser-letras-puentes",
+        "titulo": "Diseña letras y figuras caladas con puentes de unión",
+        "resultado_observable": "Una composición stencil donde las islas interiores permanecen conectadas mediante puentes visibles.",
+        "comprobacion": "Inspeccionar las letras y figuras en modo contorno y verificar visualmente que cada isla conserva al menos una conexión; los anchos requieren revisión técnica según material.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-04-LASER.docx",
+              "secciones": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad definida en la autorización M8; la fuente M4 aporta conceptos y experiencias base."
+            }
+          ]
+        }
+      },
+      {
+        "id": "laser-piezas-encajables",
+        "titulo": "Diseña piezas encajables",
+        "resultado_observable": "Dos piezas vectoriales complementarias con dimensiones digitales declaradas y una nota que identifica la tolerancia como pendiente de validación local.",
+        "comprobacion": "Revisar las dimensiones y la geometría del encaje en pantalla; anotar la holgura objetivo como hipótesis y no presentarla como tolerancia de fabricación confirmada.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-04-LASER.docx",
+              "secciones": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad definida en la autorización M8; la fuente M4 aporta conceptos y experiencias base."
+            }
+          ]
+        }
+      },
+      {
+        "id": "laser-producto-propio",
+        "titulo": "Crea tu propio producto",
+        "resultado_observable": "Un diseño digital personal que integra escala, contornos cerrados, organización por capas y, si corresponde, puentes y una nota de tolerancia pendiente.",
+        "comprobacion": "Comprobar que el SVG conserva objetos editables, incluye las decisiones y dudas para revisión técnica y no se presenta como listo para fabricar.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-04-LASER.docx",
+              "secciones": [
+                "6.1",
+                "6.2",
+                "6.3"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad definida en la autorización M8; la fuente M4 aporta conceptos y experiencias base."
+            }
+          ]
+        }
+      },
+      {
+        "id": "fotograbado-retrato-tramado",
+        "titulo": "Prepara una fotografía en escala de grises y tramado",
+        "resultado_observable": "Una imagen acondicionada en escala de grises y su versión binaria tramada (solo puntos blancos y negros) con dimensiones digitales declaradas para revisión técnica.",
+        "comprobacion": "Revisar el encuadre, el contraste, las dimensiones digitales en milímetros y la ausencia de tonos grises continuos en la versión tramada; el personal técnico debe aprobar resolución y soporte.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-05-FOTOGRABADO.docx",
+              "secciones": [
+                "1",
+                "2",
+                "3",
+                "5",
+                "6.1",
+                "7"
+              ],
+              "edicion": "No indicada",
+              "nota": "Fuente principal M9; se excluyen parámetros de potencia/velocidad y operación de maquinaria."
+            }
+          ]
+        }
+      },
+      {
+        "id": "fotograbado-espejo-negativo",
+        "titulo": "Prepara un diseño invertido en negativo y espejo",
+        "resultado_observable": "Una imagen de sujeto aislado con inversión tonal a negativo y reflejo horizontal aplicado, comparada con la versión original y pendiente de revisión técnica.",
+        "comprobacion": "Confirmar visualmente la limpieza del contorno del sujeto, la inversión de tonos claros y oscuros y el reflejo horizontal (espejo) antes de guardar la copia para revisión.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-05-FOTOGRABADO.docx",
+              "secciones": [
+                "2.5",
+                "4.1",
+                "5",
+                "6.2",
+                "7"
+              ],
+              "edicion": "No indicada",
+              "nota": "Fuente principal M9; se excluyen ajustes físicos de máquina y validación de material."
+            }
+          ]
+        }
+      },
+      {
+        "id": "fotograbado-placa-combinada",
+        "titulo": "Combina imagen tramada, texto y contorno en una placa",
+        "resultado_observable": "Un SVG editable organizado en tres capas conceptuales (contorno exterior, detalles vectoriales con texto convertido a trayecto e imagen tramada alineada) pendiente de revisión técnica.",
+        "comprobacion": "Comprobar que existen tres capas claramente nombradas, los textos están convertidos a trayectos, el contorno no invade la imagen y la imagen conserva sus proporciones sin deformarse.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-05-FOTOGRABADO.docx",
+              "secciones": [
+                "3.1",
+                "5",
+                "6.3",
+                "7"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad de cierre M9; las capas son categorías de diseño pendientes de revisión técnica, no instrucciones de máquina."
+            }
+          ]
+        }
+      },
+      {
+        "id": "proyecto-eleccion-definicion",
+        "titulo": "Elige y define tu proyecto personal",
+        "resultado_observable": "Una ficha editable con el reto elegido, el público, los soportes previstos, el alcance y las preguntas para revisión técnica.",
+        "comprobacion": "Revisar que la ficha identifica una necesidad o idea propia, propone materiales de forma hipotética y no presenta la propuesta como lista para fabricar; EcoTech aparece solo como ejemplo opcional.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-06-INTEGRADOR.docx",
+              "secciones": [
+                "1",
+                "4",
+                "5",
+                "9",
+                "10"
+              ],
+              "edicion": "No indicada",
+              "nota": "Fuente principal M10; se toman la autonomía del proyecto, el enfoque maker y el catálogo de posibilidades sin imponer un producto."
+            }
+          ]
+        }
+      },
+      {
+        "id": "proyecto-diseno-capas",
+        "titulo": "Diseña tu propuesta en un archivo maestro por capas",
+        "resultado_observable": "Un SVG editable con capas conceptuales diferenciadas, marco de trabajo, elementos vectoriales y espacio reservado para imagen o patrón.",
+        "comprobacion": "Comprobar que las capas están nombradas, que los textos permanecen editables o cuentan con copia convertida, y que no se han asignado códigos ni parámetros de maquinaria.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-06-INTEGRADOR.docx",
+              "secciones": [
+                "2",
+                "3",
+                "4",
+                "5",
+                "6.1",
+                "6.2",
+                "6.3",
+                "7"
+              ],
+              "edicion": "No indicada",
+              "nota": "Fuente principal M10; la arquitectura de capas se usa como categoría de diseño pendiente de validación local."
+            }
+          ]
+        }
+      },
+      {
+        "id": "proyecto-preparacion-archivos",
+        "titulo": "Prepara los archivos y las marcas de registro",
+        "resultado_observable": "Un paquete de trabajo con SVG maestro, previsualización PNG, marcas de alineación y exportaciones sugeridas pendientes de validación.",
+        "comprobacion": "Revisar que los archivos se abren, que la orientación de la capa textil está documentada, que las marcas coinciden visualmente y que cualquier formato adicional se entrega como propuesta.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-06-INTEGRADOR.docx",
+              "secciones": [
+                "3",
+                "4",
+                "6.1",
+                "6.2",
+                "6.3",
+                "7",
+                "Checklist"
+              ],
+              "edicion": "No indicada",
+              "nota": "Fuente principal M10; se excluyen procedimientos de equipo, valores de proceso y formatos obligatorios de máquina."
+            }
+          ]
+        }
+      },
+      {
+        "id": "proyecto-propuesta-revision",
+        "titulo": "Entrega tu propuesta para revisión técnica",
+        "resultado_observable": "Un dossier digital con ficha, diseño, archivos, checklist cumplimentada y decisiones pendientes, identificado como propuesta para revisión técnica.",
+        "comprobacion": "Verificar que el dossier reúne todos los archivos, regula dudas y decisiones, y no incluye instrucciones de operación, calibración ni mantenimiento de maquinaria.",
+        "extensiones": {
+          "fuentes_documentales": [
+            {
+              "documento": "MODULO-06-INTEGRADOR.docx",
+              "secciones": [
+                "1",
+                "5",
+                "6",
+                "7",
+                "10",
+                "Checklist"
+              ],
+              "edicion": "No indicada",
+              "nota": "Actividad de cierre M10; la validación física corresponde al personal técnico habilitado."
+            }
+          ]
+        }
+      }
+    ],
+    "cierre": "proyecto-propuesta-revision",
+    "ampliaciones": []
+  },
+  "recursos": [
+    {
+      "tipo": "presentacion",
+      "ambito": "primeros-pasos",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyos visuales"
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "formas-transformaciones",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyos visuales"
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "textos-trayectos",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyos visuales"
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "booleanas-nodos",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyos visuales"
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "reto-llavero",
+      "justificacion": "La experiencia final requiere una guía práctica paso a paso con apoyos visuales"
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "ia-diseno",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyo visual y recursos locales editables."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "vectorizar-imagenes",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyo visual y recursos locales editables."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "limpieza-vectores",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyo visual y recursos locales editables."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "siluetas-plantillas",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyo visual y recursos locales editables."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "reto-integrador",
+      "justificacion": "La experiencia requiere una guía práctica paso a paso con apoyo visual y recursos locales editables."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "vinilo-superficie",
+      "justificacion": "Guía práctica con apoyo visual y plantilla SVG original para trabajo digital."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "vinilo-textil-espejo",
+      "justificacion": "Guía práctica con apoyo visual y plantilla SVG original para trabajo digital."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "vinilo-multicapa",
+      "justificacion": "Guía práctica con apoyo visual y plantilla SVG original para trabajo digital."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "laser-pieza-corte",
+      "justificacion": "Guía de actividad práctica con ejemplo SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "laser-placa-personalizada",
+      "justificacion": "Guía de actividad práctica con ejemplo SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "laser-letras-puentes",
+      "justificacion": "Guía de actividad práctica con ejemplo SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "laser-piezas-encajables",
+      "justificacion": "Guía de actividad práctica con ejemplo SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "laser-producto-propio",
+      "justificacion": "Guía de actividad práctica con ejemplo SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "fotograbado-retrato-tramado",
+      "justificacion": "Guía de actividad práctica con imágenes de ejemplo PNG y plantilla SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "fotograbado-espejo-negativo",
+      "justificacion": "Guía de actividad práctica con imágenes de ejemplo PNG y plantilla SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "fotograbado-placa-combinada",
+      "justificacion": "Guía de actividad práctica con imágenes de ejemplo PNG y plantilla SVG original y editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "proyecto-eleccion-definicion",
+      "justificacion": "Guía práctica con mapa de ideas de ejemplo y ficha SVG editable para definir un proyecto propio."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "proyecto-diseno-capas",
+      "justificacion": "Guía práctica con plano visual de capas y documento SVG maestro editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "proyecto-preparacion-archivos",
+      "justificacion": "Guía práctica con ejemplo visual de marcas de registro y plantilla SVG editable."
+    },
+    {
+      "tipo": "presentacion",
+      "ambito": "proyecto-propuesta-revision",
+      "justificacion": "Guía práctica con checklist visual y plantilla SVG editable para el dossier de entrega."
+    }
+  ],
+  "extensiones": {
+    "identidad_visual": {
+      "composicion_institucional": "solo-circular-fab"
+    },
+    "artefactos": [
+      {
+        "id": "svg-primeros-pasos",
+        "tipo": "descargable",
+        "ambito": "primeros-pasos",
+        "titulo": "Lienzo de práctica SVG",
+        "descripcion": "Recurso visual original para explorar un documento y un objeto vectorial. Uso didáctico; no contiene parámetros de fabricación.",
+        "archivo": "recursos/svg/01-primeros-pasos.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-formas-transformaciones",
+        "tipo": "descargable",
+        "ambito": "formas-transformaciones",
+        "titulo": "Formas y transformaciones",
+        "descripcion": "Archivo SVG de práctica con formas independientes para mover, duplicar, transformar y alinear.",
+        "archivo": "recursos/svg/02-formas-transformaciones.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-textos-trayectos",
+        "tipo": "descargable",
+        "ambito": "textos-trayectos",
+        "titulo": "Texto y trayecto de práctica",
+        "descripcion": "Archivo SVG original para comparar texto editable y trazados vectoriales.",
+        "archivo": "recursos/svg/03-textos-trayectos.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-booleanas-nodos",
+        "tipo": "descargable",
+        "ambito": "booleanas-nodos",
+        "titulo": "Formas para practicar booleanas",
+        "descripcion": "Archivo SVG con formas solapadas para practicar unión, diferencia y edición de nodos.",
+        "archivo": "recursos/svg/04-booleanas-nodos.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-llavero-practica",
+        "tipo": "descargable",
+        "ambito": "reto-llavero",
+        "titulo": "Plantilla didáctica de llavero",
+        "descripcion": "Silueta SVG editable para personalizar en el reto final. No es un plano ni un archivo validado para fabricación.",
+        "archivo": "recursos/svg/05-llavero-practica.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "m2-png-ia-diseno",
+        "tipo": "descargable",
+        "ambito": "ia-diseno",
+        "titulo": "Imagen de partida · Diseñar con inteligencia artificial",
+        "descripcion": "Imagen PNG original de alto contraste para practicar sin acceso a un generador de IA; recurso didáctico, no validado para fabricación.",
+        "archivo": "recursos/png/ia-diseno.png",
+        "etiqueta": "Descargar imagen PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "m2-svg-ia-diseno",
+        "tipo": "descargable",
+        "ambito": "ia-diseno",
+        "titulo": "Plantilla SVG · Diseñar con inteligencia artificial",
+        "descripcion": "Plantilla vectorial editable para la práctica y revisión digital; no es un archivo validado para fabricación.",
+        "archivo": "recursos/svg/ia-diseno.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "m2-png-vectorizar-imagenes",
+        "tipo": "descargable",
+        "ambito": "vectorizar-imagenes",
+        "titulo": "Imagen de partida · Importar y vectorizar imágenes con Inkscape",
+        "descripcion": "Imagen PNG original de alto contraste para practicar sin acceso a un generador de IA; recurso didáctico, no validado para fabricación.",
+        "archivo": "recursos/png/vectorizar-imagenes.png",
+        "etiqueta": "Descargar imagen PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "m2-svg-vectorizar-imagenes",
+        "tipo": "descargable",
+        "ambito": "vectorizar-imagenes",
+        "titulo": "Plantilla SVG · Importar y vectorizar imágenes con Inkscape",
+        "descripcion": "Plantilla vectorial editable para la práctica y revisión digital; no es un archivo validado para fabricación.",
+        "archivo": "recursos/svg/vectorizar-imagenes.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "m2-png-limpieza-vectores",
+        "tipo": "descargable",
+        "ambito": "limpieza-vectores",
+        "titulo": "Imagen de partida · Limpiar y simplificar vectores",
+        "descripcion": "Imagen PNG original de alto contraste para practicar sin acceso a un generador de IA; recurso didáctico, no validado para fabricación.",
+        "archivo": "recursos/png/limpieza-vectores.png",
+        "etiqueta": "Descargar imagen PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "m2-svg-limpieza-vectores",
+        "tipo": "descargable",
+        "ambito": "limpieza-vectores",
+        "titulo": "Plantilla SVG · Limpiar y simplificar vectores",
+        "descripcion": "Plantilla vectorial editable para la práctica y revisión digital; no es un archivo validado para fabricación.",
+        "archivo": "recursos/svg/limpieza-vectores.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "m2-png-siluetas-plantillas",
+        "tipo": "descargable",
+        "ambito": "siluetas-plantillas",
+        "titulo": "Imagen de partida · Diseñar siluetas, contornos y plantillas para fabricación digital",
+        "descripcion": "Imagen PNG original de alto contraste para practicar sin acceso a un generador de IA; recurso didáctico, no validado para fabricación.",
+        "archivo": "recursos/png/siluetas-plantillas.png",
+        "etiqueta": "Descargar imagen PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "m2-svg-siluetas-plantillas",
+        "tipo": "descargable",
+        "ambito": "siluetas-plantillas",
+        "titulo": "Plantilla SVG · Diseñar siluetas, contornos y plantillas para fabricación digital",
+        "descripcion": "Plantilla vectorial editable para la práctica y revisión digital; no es un archivo validado para fabricación.",
+        "archivo": "recursos/svg/siluetas-plantillas.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "m2-png-reto-integrador",
+        "tipo": "descargable",
+        "ambito": "reto-integrador",
+        "titulo": "Imagen de partida · Reto integrador: crear un diseño personalizado mediante IA e Inkscape",
+        "descripcion": "Imagen PNG original de alto contraste para practicar sin acceso a un generador de IA; recurso didáctico, no validado para fabricación.",
+        "archivo": "recursos/png/reto-integrador.png",
+        "etiqueta": "Descargar imagen PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "m2-svg-reto-integrador",
+        "tipo": "descargable",
+        "ambito": "reto-integrador",
+        "titulo": "Plantilla SVG · Reto integrador: crear un diseño personalizado mediante IA e Inkscape",
+        "descripcion": "Plantilla vectorial editable para la práctica y revisión digital; no es un archivo validado para fabricación.",
+        "archivo": "recursos/svg/reto-integrador.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-vinilo-superficie",
+        "tipo": "descargable",
+        "ambito": "vinilo-superficie",
+        "titulo": "Plantilla SVG · Adhesivo monocromo para una superficie",
+        "descripcion": "Recurso vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/vinilo-superficie.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-vinilo-textil-espejo",
+        "tipo": "descargable",
+        "ambito": "vinilo-textil-espejo",
+        "titulo": "Plantilla SVG · Diseño textil en espejo",
+        "descripcion": "Recurso vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/vinilo-textil-espejo.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-vinilo-multicapa",
+        "tipo": "descargable",
+        "ambito": "vinilo-multicapa",
+        "titulo": "Plantilla SVG · Composición multicapa con marcas de registro",
+        "descripcion": "Recurso vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/vinilo-multicapa.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-laser-pieza-corte",
+        "tipo": "descargable",
+        "ambito": "laser-pieza-corte",
+        "titulo": "Plantilla SVG · Diseña una pieza para corte láser",
+        "descripcion": "Ejemplo vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/laser-pieza-corte.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-laser-placa-personalizada",
+        "tipo": "descargable",
+        "ambito": "laser-placa-personalizada",
+        "titulo": "Plantilla SVG · Combina corte y grabado en una placa personalizada",
+        "descripcion": "Ejemplo vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/laser-placa-personalizada.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-laser-letras-puentes",
+        "tipo": "descargable",
+        "ambito": "laser-letras-puentes",
+        "titulo": "Plantilla SVG · Diseña letras y figuras caladas con puentes de unión",
+        "descripcion": "Ejemplo vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/laser-letras-puentes.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-laser-piezas-encajables",
+        "tipo": "descargable",
+        "ambito": "laser-piezas-encajables",
+        "titulo": "Plantilla SVG · Diseña piezas encajables",
+        "descripcion": "Ejemplo vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/laser-piezas-encajables.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "svg-laser-producto-propio",
+        "tipo": "descargable",
+        "ambito": "laser-producto-propio",
+        "titulo": "Plantilla SVG · Crea tu propio producto",
+        "descripcion": "Ejemplo vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+        "archivo": "recursos/svg/laser-producto-propio.svg",
+        "etiqueta": "Descargar SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-fotograbado-retrato-base",
+        "tipo": "descargable",
+        "ambito": "fotograbado-retrato-tramado",
+        "titulo": "Imagen de partida en escala de grises · Retrato para tramado",
+        "descripcion": "Fotografía sintética original en escala de grises para practicar recorte y ajuste tonal sin depender de archivos externos.",
+        "archivo": "recursos/png/fotograbado-retrato-base.png",
+        "etiqueta": "Descargar imagen base PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "png-fotograbado-retrato-tramado",
+        "tipo": "descargable",
+        "ambito": "fotograbado-retrato-tramado",
+        "titulo": "Ejemplo binario tramado · Retrato",
+        "descripcion": "Referencia visual original con tramado binario de puntos blancos y negros para comparar en pantalla; pendiente de revisión técnica.",
+        "archivo": "recursos/png/fotograbado-retrato-tramado.png",
+        "etiqueta": "Descargar ejemplo tramado PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "svg-fotograbado-retrato-tramado",
+        "tipo": "descargable",
+        "ambito": "fotograbado-retrato-tramado",
+        "titulo": "Plantilla SVG · Encuadre y escala digital para fotograbado",
+        "descripcion": "Lienzo SVG editable en milímetros para practicar el encuadre digital; no es un archivo validado para fabricación.",
+        "archivo": "recursos/svg/fotograbado-retrato-tramado.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-fotograbado-espejo-negativo",
+        "tipo": "descargable",
+        "ambito": "fotograbado-espejo-negativo",
+        "titulo": "Ejemplo PNG · Sujeto en negativo y reflejo horizontal",
+        "descripcion": "Imagen original invertida en negativo y reflejada horizontalmente sobre fondo blanco para analizar la polaridad óptica.",
+        "archivo": "recursos/png/fotograbado-espejo-negativo.png",
+        "etiqueta": "Descargar ejemplo PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "svg-fotograbado-espejo-negativo",
+        "tipo": "descargable",
+        "ambito": "fotograbado-espejo-negativo",
+        "titulo": "Plantilla SVG · Comparativa original vs. negativo en espejo",
+        "descripcion": "Esquema vectorial editable para comparar la orientación directa y reflejada; uso didáctico pendiente de revisión técnica.",
+        "archivo": "recursos/svg/fotograbado-espejo-negativo.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-fotograbado-placa-tramada",
+        "tipo": "descargable",
+        "ambito": "fotograbado-placa-combinada",
+        "titulo": "Imagen tramada PNG · Emblema para placa combinada",
+        "descripcion": "Mapa de bits binario original listo para importar en la capa de fotograbado sin deformar su escala.",
+        "archivo": "recursos/png/fotograbado-placa-tramada.png",
+        "etiqueta": "Descargar imagen tramada PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "svg-fotograbado-placa-combinada",
+        "tipo": "descargable",
+        "ambito": "fotograbado-placa-combinada",
+        "titulo": "Plantilla SVG · Placa conmemorativa en tres capas",
+        "descripcion": "Composición SVG editable con capas diferenciadas de contorno, detalles vectoriales y espacio de imagen tramada; pendiente de revisión técnica.",
+        "archivo": "recursos/svg/fotograbado-placa-combinada.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-proyecto-mapa-opciones",
+        "tipo": "descargable",
+        "ambito": "proyecto-eleccion-definicion",
+        "titulo": "Mapa visual de ideas · Elige tu proyecto",
+        "descripcion": "Mapa original con seis puntos de partida posibles; EcoTech aparece como ejemplo opcional.",
+        "archivo": "recursos/png/proyecto-mapa-opciones.png",
+        "etiqueta": "Descargar mapa PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "proyecto-ficha-definicion",
+        "tipo": "descargable",
+        "ambito": "proyecto-eleccion-definicion",
+        "titulo": "Plantilla SVG · Ficha de definición del proyecto",
+        "descripcion": "Ficha editable para reto, público, soportes, alcance y dudas de revisión.",
+        "archivo": "recursos/svg/proyecto-ficha-definicion.svg",
+        "etiqueta": "Descargar ficha SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-proyecto-plano-capas",
+        "tipo": "descargable",
+        "ambito": "proyecto-diseno-capas",
+        "titulo": "Ejemplo visual · Archivo maestro por capas",
+        "descripcion": "Esquema original de capas conceptuales para un proyecto híbrido propio.",
+        "archivo": "recursos/png/proyecto-plano-capas.png",
+        "etiqueta": "Descargar ejemplo PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "proyecto-plano-master-capas",
+        "tipo": "descargable",
+        "ambito": "proyecto-diseno-capas",
+        "titulo": "Plantilla SVG · Archivo maestro por capas",
+        "descripcion": "Documento editable con capas conceptuales y marco de trabajo; sin parámetros de máquina.",
+        "archivo": "recursos/svg/proyecto-plano-master-capas.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-proyecto-marcas-registro",
+        "tipo": "descargable",
+        "ambito": "proyecto-preparacion-archivos",
+        "titulo": "Ejemplo visual · Marcas de registro",
+        "descripcion": "Referencia visual para comprobar la coincidencia de marcas entre capas.",
+        "archivo": "recursos/png/proyecto-marcas-registro.png",
+        "etiqueta": "Descargar ejemplo PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "proyecto-marcas-registro",
+        "tipo": "descargable",
+        "ambito": "proyecto-preparacion-archivos",
+        "titulo": "Plantilla SVG · Marcas de registro",
+        "descripcion": "Plantilla editable con marcas de alineación y espacio para notas de revisión.",
+        "archivo": "recursos/svg/proyecto-marcas-registro.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      },
+      {
+        "id": "png-proyecto-checklist-entrega",
+        "tipo": "descargable",
+        "ambito": "proyecto-propuesta-revision",
+        "titulo": "Ejemplo visual · Checklist de entrega",
+        "descripcion": "Resumen visual de los archivos y comprobaciones del dossier de propuesta.",
+        "archivo": "recursos/png/proyecto-checklist-entrega.png",
+        "etiqueta": "Descargar checklist PNG",
+        "mime": "image/png"
+      },
+      {
+        "id": "proyecto-dossier-entrega",
+        "tipo": "descargable",
+        "ambito": "proyecto-propuesta-revision",
+        "titulo": "Plantilla SVG · Portada del dossier de entrega",
+        "descripcion": "Portada editable para identificar la propuesta, su autoría y las decisiones pendientes.",
+        "archivo": "recursos/svg/proyecto-dossier-entrega.svg",
+        "etiqueta": "Descargar plantilla SVG",
+        "mime": "image/svg+xml"
+      }
+    ],
+    "sandbox_pedagogico": {
+      "alcance": "Uso local de SVG/PNG; la generación por IA es opcional y utiliza servicios externos si se elige.",
+      "privacidad": "No introducir datos personales ni imágenes identificables de terceros; verificar los términos y condiciones del servicio elegido.",
+      "alternativa": "Usar las imágenes y plantillas locales incluidas en recursos/ si no hay acceso a IA o conexión.",
+      "limites": "No conectar, operar ni calibrar maquinaria; los archivos son propuestas didácticas pendientes de revisión técnica."
+    },
+    "fuentes_documentales": [
+      {
+        "documento": "MODULO-03-VINILO.docx",
+        "ubicacion": "01-INGENIERIAS del paquete de contexto",
+        "secciones": [
+          "6.1",
+          "6.2",
+          "6.3"
+        ],
+        "nota": "Fuente principal; no se indican edici?n ni paginaci?n. Los valores de material se remiten a fichas aprobadas por el centro."
+      },
+      {
+        "documento": "MODULO-04-LASER.docx",
+        "ubicacion": "01-INGENIERIAS del paquete de contexto",
+        "secciones": [
+          "2",
+          "3",
+          "6.1",
+          "6.2",
+          "6.3"
+        ],
+        "nota": "Fuente principal M8; edici?n y paginaci?n no indicadas. Las cinco actividades siguen la autorizaci?n de la especialista. Se evitan instrucciones de operaci?n de maquinaria."
+      },
+      {
+        "documento": "MODULO-05-FOTOGRABADO.docx",
+        "ubicacion": "01-INGENIERIAS del paquete de contexto",
+        "secciones": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6.1",
+          "6.2",
+          "6.3",
+          "7"
+        ],
+        "nota": "Fuente principal M9; edición y paginación no indicadas. Se excluyen operación, ajuste focal, mantenimiento y parámetros de máquina no validados localmente."
+      },
+      {
+        "documento": "MODULO-06-INTEGRADOR.docx",
+        "ubicacion": "01-INGENIERIAS del paquete de contexto",
+        "secciones": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6.1",
+          "6.2",
+          "6.3",
+          "7",
+          "9",
+          "10",
+          "Checklist"
+        ],
+        "nota": "Fuente principal M10; edición y paginación no indicadas. Se excluyen operación, ajuste, mantenimiento y parámetros de maquinaria. EcoTech se usa como ejemplo opcional."
+      }
+    ]
+  }
+}

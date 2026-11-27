@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Composición multicapa · Actividad práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html"><img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB"><span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 3 · Actividad práctica 3 de 3</span></span></a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la actividad">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false"><span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span></button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Experiencia 3 · Actividad práctica 3 de 3</span>
+    <section class="cf-panel">
+      <h1>Composición multicapa con marcas de registro</h1>
+      <p><strong>Reto:</strong> transforma la insignia del ejemplo en una composición personal de dos colores y organiza cada color en su propia capa.</p>
+      <p><strong>Resultado:</strong> un documento SVG editable que permite revisar por separado las formas y las referencias de alineación.</p>
+    </section>
+    <ol>
+      <li><strong>Abre y duplica el ejemplo.</strong> Conserva una versión inicial antes de reorganizar objetos.</li>
+      <li><strong>Personaliza las formas:</strong> cambia el símbolo y los colores planos. Mantén cada componente seleccionable.</li>
+      <li><strong>Crea dos capas</strong> con nombres comprensibles, por ejemplo «Color A» y «Color B», y mueve a cada una las formas que le correspondan.</li>
+      <li><strong>Añade marcas de referencia</strong> fuera de la composición. Duplica las marcas en ambas capas sin desplazarlas; el objetivo es comparar su coincidencia en el mismo documento.</li>
+      <li><strong>Revisa solapamientos:</strong> alterna la visibilidad de las capas. Si exploras una diferencia booleana, hazlo en duplicados y conserva la versión previa.</li>
+      <li><strong>Guarda el SVG</strong> y comprueba que puedes seleccionar y ocultar cada capa por separado.</li>
+    </ol>
+    <figure class="cf-panel">
+      <img src="../../recursos/svg/vinilo-multicapa.svg" alt="Insignia en dos colores con marcas coincidentes en las esquinas">
+      <figcaption>Las marcas sirven aquí como referencia visual en el documento, no como instrucciones de montaje.</figcaption>
+      <a class="cf-button cf-button--secondary" href="../../recursos/svg/vinilo-multicapa.svg" download>Descargar ejemplo SVG</a>
+    </figure>
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de cerrar la experiencia:</legend>
+        <label><input type="checkbox"> Puedo activar y ocultar las dos capas por separado.</label>
+        <label><input type="checkbox"> Las marcas de referencia ocupan las mismas posiciones en ambas capas.</label>
+        <label><input type="checkbox"> Conservo una copia editable anterior a cualquier operación booleana.</label>
+        <label><input type="checkbox"> He guardado el archivo como propuesta pendiente de revisión técnica.</label>
+      </fieldset>
+    </section>
+    <aside class="cf-alert cf-alert--warning">La actividad termina en el archivo digital. No incluye corte, pelado, alineación física ni aplicación de vinilo; esas decisiones corresponden al personal técnico habilitado.</aside>
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación entre actividades prácticas">
+      <a class="cf-button cf-button--secondary" href="../vinilo-textil-espejo/inicio.html">← Actividad anterior: diseño textil en espejo</a>
+      <a class="cf-button cf-button--primary" href="../../inicio.html">Volver a las experiencias →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

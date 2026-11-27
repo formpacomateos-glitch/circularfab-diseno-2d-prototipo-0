@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prepara una fotografía en escala de grises y tramado · Actividad práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html"><img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB"><span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 5 · Actividad práctica 1 de 3</span></span></a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la actividad práctica">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false"><span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span></button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Experiencia 5 · Actividad práctica 1 de 3</span>
+    <section class="cf-panel">
+      <h1>Prepara una fotografía en escala de grises y tramado</h1>
+      <p><strong>Reto:</strong> acondiciona una imagen en escala de grises y convierte sus tonos continuos en una trama de puntos blancos y negros puros sin deformar sus dimensiones digitales.</p>
+    </section>
+    <ol>
+      <li><strong>Importa la imagen de partida.</strong> Abre la plantilla SVG en Inkscape e importa la imagen base (o una fotografía propia libre de datos personales) dentro del marco de referencia en milímetros.</li>
+      <li><strong>Encuadra el sujeto.</strong> Dibuja un rectángulo o elipse sobre la zona principal y utiliza una máscara o recorte (<em>Objeto → Clip / Máscara</em>) para aislar el retrato u objeto.</li>
+      <li><strong>Desatura y ajusta el contraste.</strong> Convierte a escala de grises (<em>Filtros → Color → Escala de grises</em>) y refuerza ligeramente el contraste para separar luces y sombras sin empastar zonas oscuras en negro sólido.</li>
+      <li><strong>Fija el tamaño digital antes de tramar.</strong> Declara las dimensiones previstas en milímetros (como referencia didáctica, 100 × 120 mm) y exporta en formato PNG sin compresión con pérdida. Evita estirar la imagen después de tramarla.</li>
+      <li><strong>Compara con el tramado binario.</strong> Transforma la imagen exportada mediante un procesador de tramado (como Stucki o Jarvis en herramienta local u online opcional) o analiza el ejemplo tramado incluido haciendo zoom hasta distinguir los puntos blancos y negros sin grises intermedios.</li>
+    </ol>
+    <figure class="cf-panel">
+      <img src="../../recursos/png/fotograbado-retrato-tramado.png" alt="Ejemplo de retrato convertido a tramado binario de puntos blancos y negros puros">
+      <figcaption>Ejemplo tramado binario (solo puntos blancos y negros). La densidad y resolución definitiva deben validarse con el personal técnico según el material.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/fotograbado-retrato-base.png" download>Descargar base PNG</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/fotograbado-retrato-tramado.png" download>Descargar tramado PNG</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/fotograbado-retrato-tramado.svg" download>Descargar plantilla SVG</a>
+      </div>
+    </figure>
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de cerrar la actividad práctica:</legend>
+        <label><input type="checkbox"> La imagen está convertida a escala de grises y mantiene detalles legibles en luces y sombras.</label>
+        <label><input type="checkbox"> Al ampliar la versión tramada, solo se observan puntos blancos y negros puros (sin tonos grises continuos).</label>
+        <label><input type="checkbox"> Las dimensiones digitales declaradas en milímetros se definieron antes del tramado y no se deformaron.</label>
+        <label><input type="checkbox"> He marcado la entrega como propuesta digital pendiente de revisión técnica.</label>
+      </fieldset>
+    </section>
+    <aside class="cf-alert cf-alert--warning">No se incluyen valores de potencia, velocidad ni operación de maquinaria. Cualquier elección de soporte o densidad en DPI debe aprobarla el personal técnico del centro.</aside>
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación entre actividades prácticas">
+      <a class="cf-button cf-button--secondary" href="../../inicio.html">← Volver a Experiencias</a>
+      <a class="cf-button cf-button--primary" href="../fotograbado-espejo-negativo/inicio.html">Siguiente actividad práctica →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Reto integrador: paisaje personalizable</title>
+  <desc>Composición editable de sol, colinas y una hoja como ejemplo de integración de imagen y vectores.</desc>
+  <rect width="1200" height="800" rx="40" fill="#fff"/>
+  <circle cx="850" cy="255" r="95" fill="#f3c45f" stroke="#173b32" stroke-width="16"/>
+  <path d="M200 560 450 310l218 250z" fill="#72bd8b" stroke="#173b32" stroke-linejoin="round" stroke-width="18"/>
+  <path d="m475 560 212-192 280 192z" fill="#a8d7b4" stroke="#173b32" stroke-linejoin="round" stroke-width="18"/>
+  <path d="M285 630c145-30 326-30 472 0s298 30 460 0" fill="none" stroke="#173b32" stroke-linecap="round" stroke-width="22"/>
+  <path d="M570 500c10-64 53-105 111-100-5 60-47 100-111 100m2 0c-52-4-80-37-74-84 47 2 76 32 74 84" fill="#f3c45f" stroke="#173b32" stroke-linejoin="round" stroke-width="12"/>
+</svg>

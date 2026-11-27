@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="100mm" height="70mm" viewBox="0 0 100 70" role="img" aria-labelledby="title desc">
+  <title id="title">Placa geométrica: ejemplo vectorial a escala didáctica</title>
+  <desc id="desc">Contorno rectangular redondeado y orificio cerrado. Ejemplo editable de 100 por 70 milímetros; requiere revisión técnica antes de cualquier uso físico.</desc>
+  <g id="propuesta-contorno" inkscape:label="Contorno conceptual - revisar">
+    <rect x="10" y="10" width="80" height="50" rx="9" fill="#eef5f8" stroke="#185b78" stroke-width="1"/>
+    <circle cx="50" cy="19" r="3" fill="#ffffff" stroke="#185b78" stroke-width="1"/>
+    <path d="M34 42h32" fill="none" stroke="#185b78" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="50" cy="42" r="5" fill="#62a0b7"/>
+  </g>
+</svg>

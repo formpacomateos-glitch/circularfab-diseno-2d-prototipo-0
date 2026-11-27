@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Referencia de vectorización: cítrico geométrico</title>
+  <desc>Formas de color plano para comparar una imagen PNG con objetos vectoriales editables.</desc>
+  <rect width="1200" height="800" rx="40" fill="#fff"/>
+  <circle cx="570" cy="415" r="220" fill="#f3c45f" stroke="#173b32" stroke-width="20"/>
+  <path d="M570 195c35-114 143-138 226-95-26 91-116 132-226 95" fill="#72bd8b" stroke="#173b32" stroke-linejoin="round" stroke-width="18"/>
+  <path d="M570 222v386M387 321l366 188M387 509l366-188" fill="none" stroke="#fff9e8" stroke-linecap="round" stroke-width="18"/>
+  <circle cx="570" cy="415" r="32" fill="#fff9e8"/>
+</svg>

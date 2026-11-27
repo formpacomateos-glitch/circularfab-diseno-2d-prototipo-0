@@ -1,0 +1,197 @@
+{
+  "producto": "Circular FAB",
+  "curso": "Diseño 2D para la Fabricación Digital 2027",
+  "bloque": "Bloque 10 - Adhesivo monocromo para una superficie",
+  "descripcion": "Una propuesta SVG monocroma con formas vectoriales editables y un marco visual de referencia, identificada como pendiente de revisión técnica.",
+  "duracion": "",
+  "perfil_pedagogico": "PATHWAY_PRACTICO",
+  "recursos_seleccionados": [
+    "presentacion"
+  ],
+  "recursos_curso": [],
+  "pathway": {
+    "perfil_pedagogico": "PATHWAY_PRACTICO",
+    "unidad_ids": [
+      "vinilo-superficie"
+    ],
+    "unidad_id": "vinilo-superficie",
+    "titulo": "Adhesivo monocromo para una superficie",
+    "resultado_observable": "Una propuesta SVG monocroma con formas vectoriales editables y un marco visual de referencia, identificada como pendiente de revisión técnica.",
+    "comprobacion": "Comprobar que el SVG se abre, que el texto convertido y las formas pueden seleccionarse, y que los detalles se contrastan con una ficha de material aprobada por el centro; no asumir umbrales universales.",
+    "es_cierre": false,
+    "es_ampliacion": false,
+    "siguiente_unidad": "vinilo-textil-espejo",
+    "siguiente_titulo": "Diseño textil en espejo",
+    "anterior_unidad": "reto-integrador",
+    "anterior_titulo": "Reto integrador: crear un diseño personalizado mediante IA e Inkscape",
+    "recursos_seleccionados": [
+      "presentacion"
+    ],
+    "recursos_curso": [],
+    "recursos_detalle": [
+      {
+        "tipo": "presentacion",
+        "ambito": "vinilo-superficie",
+        "justificacion": "Guía práctica con apoyo visual y plantilla SVG original para trabajo digital."
+      }
+    ],
+    "recorrido": {
+      "principal": [
+        {
+          "id": "primeros-pasos",
+          "titulo": "Primeros pasos con Inkscape",
+          "resultado_observable": "Un documento SVG propio guardado y vuelto a abrir en Inkscape",
+          "comprobacion": "Confirmar que el archivo se guarda con extensión SVG, vuelve a abrirse y conserva su objeto vectorial editable"
+        },
+        {
+          "id": "formas-transformaciones",
+          "titulo": "Formas y transformaciones",
+          "resultado_observable": "Una composición personal de formas geométricas movidas, duplicadas, escaladas, rotadas y alineadas",
+          "comprobacion": "Revisar en Inkscape que las formas se puedan seleccionar y editar por separado y que la alineación se haya realizado con las herramientas del programa"
+        },
+        {
+          "id": "textos-trayectos",
+          "titulo": "Textos y trayectos",
+          "resultado_observable": "Un SVG con texto editable, una copia convertida a trayecto y un trayecto dibujado por la persona",
+          "comprobacion": "Verificar que el texto original continúa editable y que la copia convertida y el trayecto se pueden seleccionar como objetos vectoriales"
+        },
+        {
+          "id": "booleanas-nodos",
+          "titulo": "Operaciones booleanas y edición de nodos",
+          "resultado_observable": "Una forma compuesta mediante operaciones booleanas y ajustada con la herramienta de nodos",
+          "comprobacion": "Inspeccionar el resultado en Inkscape y confirmar que la unión y la diferencia producen el contorno esperado"
+        },
+        {
+          "id": "reto-llavero",
+          "titulo": "Reto final: diseño de un llavero personalizado",
+          "resultado_observable": "Un diseño conceptual de llavero con silueta y detalles personalizados guardado como SVG editable",
+          "comprobacion": "Abrir el SVG, revisar su silueta, abertura y personalización, y confirmar que está identificado como diseño digital pendiente de revisión técnica, no como archivo listo para fabricar"
+        },
+        {
+          "id": "ia-diseno",
+          "titulo": "Diseñar con inteligencia artificial",
+          "resultado_observable": "Un prompt en español y una imagen plana seleccionada o refinada para usar como punto de partida del diseño.",
+          "comprobacion": "Revisar que el prompt describa concepto, estilo y restricciones visuales, y que la imagen se entienda sin depender de detalles pequeños."
+        },
+        {
+          "id": "vectorizar-imagenes",
+          "titulo": "Importar y vectorizar imágenes con Inkscape",
+          "resultado_observable": "Un SVG editable obtenido a partir de una imagen PNG de alto contraste, con el original conservado para comparar.",
+          "comprobacion": "Comprobar que se distingue el mapa de bits del trayecto y que el vector puede seleccionarse y editarse en Inkscape."
+        },
+        {
+          "id": "limpieza-vectores",
+          "titulo": "Limpiar y simplificar vectores",
+          "resultado_observable": "Una copia SVG revisada, con elementos no deseados retirados y una simplificación comparada con el original.",
+          "comprobacion": "Confirmar que los detalles conservados siguen legibles, los nodos son editables y la simplificación no deforma el diseño."
+        },
+        {
+          "id": "siluetas-plantillas",
+          "titulo": "Diseñar siluetas, contornos y plantillas para fabricación digital",
+          "resultado_observable": "Una composición vectorial editable de silueta, contorno y elementos de plantilla, identificada como propuesta para revisión técnica.",
+          "comprobacion": "Revisar visualmente el contorno, las formas internas y la organización de objetos; identificar el archivo como diseño didáctico no validado para fabricación."
+        },
+        {
+          "id": "reto-integrador",
+          "titulo": "Reto integrador: crear un diseño personalizado mediante IA e Inkscape",
+          "resultado_observable": "Un diseño personalizado con una imagen propia o de partida, vector editable y una previsualización PNG, guardado para revisión.",
+          "comprobacion": "Abrir los archivos, confirmar que el SVG conserva objetos editables y que el conjunto está marcado como pendiente de revisión técnica, no listo para fabricar."
+        },
+        {
+          "id": "vinilo-superficie",
+          "titulo": "Adhesivo monocromo para una superficie",
+          "resultado_observable": "Una propuesta SVG monocroma con formas vectoriales editables y un marco visual de referencia, identificada como pendiente de revisión técnica.",
+          "comprobacion": "Comprobar que el SVG se abre, que el texto convertido y las formas pueden seleccionarse, y que los detalles se contrastan con una ficha de material aprobada por el centro; no asumir umbrales universales."
+        },
+        {
+          "id": "vinilo-textil-espejo",
+          "titulo": "Diseño textil en espejo",
+          "resultado_observable": "Una composición vectorial personal y una copia reflejada horizontalmente para comparar, sin presentarla como lista para aplicación física.",
+          "comprobacion": "Comparar ambas versiones, confirmar la orientación reflejada y guardar el SVG editable para revisión técnica."
+        },
+        {
+          "id": "vinilo-multicapa",
+          "titulo": "Composición multicapa con marcas de registro",
+          "resultado_observable": "Dos capas vectoriales diferenciadas con marcas de registro coincidentes en el documento editable.",
+          "comprobacion": "Revisar la separación de capas, la coincidencia visual de las marcas y la conservación de una copia editable; cualquier aplicación física requiere revisión técnica."
+        },
+        {
+          "id": "laser-pieza-corte",
+          "titulo": "Diseña una pieza para corte láser",
+          "resultado_observable": "Un SVG editable a escala digital 1:1 con una silueta y contornos cerrados, identificado como propuesta pendiente de revisión técnica.",
+          "comprobacion": "Revisar las unidades en milímetros, la escala declarada, el cierre del contorno y la ausencia de líneas duplicadas; el personal técnico debe revisar cualquier uso físico."
+        },
+        {
+          "id": "laser-placa-personalizada",
+          "titulo": "Combina corte y grabado en una placa personalizada",
+          "resultado_observable": "Una placa conceptual con contorno y detalles organizados en capas diferenciadas dentro de un SVG editable.",
+          "comprobacion": "Comprobar que las capas se identifican con nombres claros, que el contorno y los detalles se distinguen, y que no se han asignado parámetros de maquinaria."
+        },
+        {
+          "id": "laser-letras-puentes",
+          "titulo": "Diseña letras y figuras caladas con puentes de unión",
+          "resultado_observable": "Una composición stencil donde las islas interiores permanecen conectadas mediante puentes visibles.",
+          "comprobacion": "Inspeccionar las letras y figuras en modo contorno y verificar visualmente que cada isla conserva al menos una conexión; los anchos requieren revisión técnica según material."
+        },
+        {
+          "id": "laser-piezas-encajables",
+          "titulo": "Diseña piezas encajables",
+          "resultado_observable": "Dos piezas vectoriales complementarias con dimensiones digitales declaradas y una nota que identifica la tolerancia como pendiente de validación local.",
+          "comprobacion": "Revisar las dimensiones y la geometría del encaje en pantalla; anotar la holgura objetivo como hipótesis y no presentarla como tolerancia de fabricación confirmada."
+        },
+        {
+          "id": "laser-producto-propio",
+          "titulo": "Crea tu propio producto",
+          "resultado_observable": "Un diseño digital personal que integra escala, contornos cerrados, organización por capas y, si corresponde, puentes y una nota de tolerancia pendiente.",
+          "comprobacion": "Comprobar que el SVG conserva objetos editables, incluye las decisiones y dudas para revisión técnica y no se presenta como listo para fabricar."
+        },
+        {
+          "id": "fotograbado-retrato-tramado",
+          "titulo": "Prepara una fotografía en escala de grises y tramado",
+          "resultado_observable": "Una imagen acondicionada en escala de grises y su versión binaria tramada (solo puntos blancos y negros) con dimensiones digitales declaradas para revisión técnica.",
+          "comprobacion": "Revisar el encuadre, el contraste, las dimensiones digitales en milímetros y la ausencia de tonos grises continuos en la versión tramada; el personal técnico debe aprobar resolución y soporte."
+        },
+        {
+          "id": "fotograbado-espejo-negativo",
+          "titulo": "Prepara un diseño invertido en negativo y espejo",
+          "resultado_observable": "Una imagen de sujeto aislado con inversión tonal a negativo y reflejo horizontal aplicado, comparada con la versión original y pendiente de revisión técnica.",
+          "comprobacion": "Confirmar visualmente la limpieza del contorno del sujeto, la inversión de tonos claros y oscuros y el reflejo horizontal (espejo) antes de guardar la copia para revisión."
+        },
+        {
+          "id": "fotograbado-placa-combinada",
+          "titulo": "Combina imagen tramada, texto y contorno en una placa",
+          "resultado_observable": "Un SVG editable organizado en tres capas conceptuales (contorno exterior, detalles vectoriales con texto convertido a trayecto e imagen tramada alineada) pendiente de revisión técnica.",
+          "comprobacion": "Comprobar que existen tres capas claramente nombradas, los textos están convertidos a trayectos, el contorno no invade la imagen y la imagen conserva sus proporciones sin deformarse."
+        }
+      ],
+      "cierre": "fotograbado-placa-combinada",
+      "ampliaciones": []
+    }
+  },
+  "slides": [
+    {
+      "id": 1,
+      "titulo": "Contenido provisional",
+      "objetivo": "Sustituir por datos validados",
+      "guion": "Guion docente pendiente de generar.",
+      "pregunta": "Pregunta de activacion pendiente.",
+      "nota": "Nota de facilitacion pendiente."
+    }
+  ],
+  "flashcards": [],
+  "casos": [],
+  "test": [],
+  "artefactos": [
+    {
+      "id": "svg-vinilo-superficie",
+      "tipo": "descargable",
+      "ambito": "vinilo-superficie",
+      "titulo": "Plantilla SVG · Adhesivo monocromo para una superficie",
+      "descripcion": "Recurso vectorial original para práctica digital; pendiente de revisión técnica y no validado para fabricación.",
+      "archivo": "recursos/svg/vinilo-superficie.svg",
+      "etiqueta": "Descargar SVG",
+      "mime": "image/svg+xml"
+    }
+  ],
+  "mapa_mental_fuente": "recursos/mapa-mental.md"
+}

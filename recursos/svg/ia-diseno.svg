@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Idea vectorial: brote geométrico</title>
+  <desc>Ilustración editable de un brote con hojas planas y formas sencillas.</desc>
+  <rect width="1200" height="800" rx="40" fill="#fff"/>
+  <path d="M600 620V360" fill="none" stroke="#173b32" stroke-linecap="round" stroke-width="36"/>
+  <path d="M590 485C445 485 356 405 366 278c131-11 218 63 224 198" fill="#72bd8b" stroke="#173b32" stroke-linejoin="round" stroke-width="18"/>
+  <path d="M610 430c8-142 95-223 224-210 9 127-77 210-224 210" fill="#f3c45f" stroke="#173b32" stroke-linejoin="round" stroke-width="18"/>
+  <path d="M418 320c47 39 96 87 144 146M790 266c-60 39-117 88-168 147" fill="none" stroke="#173b32" stroke-linecap="round" stroke-width="14"/>
+  <path d="M475 620h250" fill="none" stroke="#173b32" stroke-linecap="round" stroke-width="24"/>
+</svg>

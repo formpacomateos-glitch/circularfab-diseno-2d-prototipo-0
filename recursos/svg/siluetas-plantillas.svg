@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Plantilla digital: medallón geométrico</title>
+  <desc>Composición vectorial editable con silueta, contorno y formas interiores para revisión técnica.</desc>
+  <rect width="1200" height="800" rx="40" fill="#fff"/>
+  <path d="M600 125 830 255v265L600 655 370 520V255z" fill="#72bd8b" stroke="#173b32" stroke-linejoin="round" stroke-width="22"/>
+  <path d="M600 195 765 289v193L600 578 435 482V289z" fill="none" stroke="#173b32" stroke-linejoin="round" stroke-width="14"/>
+  <path d="m600 270 34 85 91 5-70 57 23 89-78-49-78 49 23-89-70-57 91-5z" fill="#f3c45f" stroke="#173b32" stroke-linejoin="round" stroke-width="12"/>
+  <circle cx="600" cy="205" r="18" fill="#fff" stroke="#173b32" stroke-width="12"/>
+</svg>

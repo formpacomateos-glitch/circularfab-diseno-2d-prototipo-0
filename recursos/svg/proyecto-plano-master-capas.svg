@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="180mm" height="120mm" viewBox="0 0 180 120">
+  <title>Archivo maestro conceptual por capas</title>
+  <rect x="0" y="0" width="180" height="120" fill="#ffffff"/>
+  <g inkscape:groupmode="layer" inkscape:label="Contorno y estructura" id="capa-a">
+    <rect x="10" y="10" width="160" height="100" rx="6" fill="none" stroke="#b91c1c" stroke-width="0.5"/>
+    <text x="16" y="19" font-family="sans-serif" font-size="4.6" fill="#b91c1c">CAPA A · CONTORNO Y ESTRUCTURA</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Detalles vectoriales" id="capa-b">
+    <rect x="22" y="26" width="136" height="70" rx="4" fill="none" stroke="#1d4ed8" stroke-width="0.4"/>
+    <text x="90" y="37" text-anchor="middle" font-family="sans-serif" font-size="5" font-weight="bold" fill="#1d4ed8">PROYECTO PERSONAL</text>
+    <text x="90" y="45" text-anchor="middle" font-family="sans-serif" font-size="3.4" fill="#1d4ed8">Detalles vectoriales convertidos en copia</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Imagen o patrón" id="capa-c">
+    <rect x="66" y="50" width="48" height="38" rx="2" fill="#f1f5f9" stroke="#0f766e" stroke-width="0.4" stroke-dasharray="2 1.4"/>
+    <circle cx="90" cy="69" r="12" fill="#cbd5e1" stroke="#334155" stroke-width="0.3"/>
+    <text x="90" y="70" text-anchor="middle" font-family="sans-serif" font-size="3" fill="#0f172a">Imagen o patrón</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Marcas de registro" id="marcas">
+    <g stroke="#32855a" stroke-width="0.45">
+      <line x1="15" y1="15" x2="21" y2="15"/><line x1="18" y1="12" x2="18" y2="18"/>
+      <line x1="159" y1="15" x2="165" y2="15"/><line x1="162" y1="12" x2="162" y2="18"/>
+      <line x1="15" y1="105" x2="21" y2="105"/><line x1="18" y1="102" x2="18" y2="108"/>
+      <line x1="159" y1="105" x2="165" y2="105"/><line x1="162" y1="102" x2="162" y2="108"/>
+    </g>
+    <text x="90" y="113" text-anchor="middle" font-family="sans-serif" font-size="3.2" fill="#587082">Propuesta digital · revisión técnica pendiente</text>
+  </g>
+</svg>

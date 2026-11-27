@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Operaciones booleanas y nodos</title>
+  <desc id="desc">Formas superpuestas y dos resultados conceptuales: unión y diferencia. El ejemplo es solo visual.</desc>
+  <rect width="640" height="360" fill="#f3f5f8"/>
+  <text x="38" y="48" font-family="sans-serif" font-size="21" font-weight="700" fill="#18324a">Combina y ajusta formas</text>
+  <text x="58" y="92" font-family="sans-serif" font-size="15" fill="#43556a">Antes</text>
+  <circle cx="112" cy="166" r="55" fill="#82c7c1" fill-opacity=".92" stroke="#18324a" stroke-width="3"/>
+  <rect x="144" y="132" width="104" height="76" rx="8" fill="#f4b942" fill-opacity=".92" stroke="#18324a" stroke-width="3"/>
+  <text x="322" y="92" font-family="sans-serif" font-size="15" fill="#43556a">Unión</text>
+  <path d="M368 111a55 55 0 0 0 0 110h56v-76h-24a55 55 0 0 0-32-34z" fill="#82c7c1" stroke="#18324a" stroke-width="3"/>
+  <text x="478" y="92" font-family="sans-serif" font-size="15" fill="#43556a">Diferencia</text>
+  <path d="M492 166a55 55 0 1 1 110 0h-55v42h-55z" fill="#f4b942" fill-rule="evenodd" stroke="#18324a" stroke-width="3"/>
+  <path d="M68 276h504" stroke="#64748b" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="90" y="314" font-family="sans-serif" font-size="15" fill="#43556a">Conserva una copia antes de probar una operación.</text>
+</svg>

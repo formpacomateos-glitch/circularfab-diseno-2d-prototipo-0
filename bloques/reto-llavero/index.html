@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reto final: diseño de un llavero personalizado · Diseño 2D</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="inicio.html" aria-label="Inicio del reto final">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy">
+        <span class="cf-brand__title">Circular FAB</span>
+        <span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 1 · Actividad práctica 5 de 5</span>
+      </span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación del reto">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" aria-current="page">Reto final</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span>
+      <span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--success">Reto final · Actividad práctica 5 de 5</span>
+    <section class="cf-panel">
+      <h1>Diseña un llavero personalizado</h1>
+      <p><strong>Objetivo práctico:</strong> integrar formas, texto, trayectos, operaciones booleanas y nodos en un diseño digital propio.</p>
+      <p><strong>Resultado esperado:</strong> un SVG editable de un llavero conceptual, guardado para revisión.</p>
+    </section>
+
+    <div>
+      <section class="cf-panel">
+        <h2>Reto paso a paso</h2>
+        <ol>
+          <li><strong>Descarga y abre la plantilla.</strong> Usa «Guardar como» para crear tu propio archivo de trabajo.</li>
+          <li><strong>Personaliza el cuerpo:</strong> cambia el texto por un nombre corto, palabra o iniciales. Decide qué formas geométricas expresan mejor tu idea.</li>
+          <li><strong>Modifica la composición</strong> con las herramientas de selección y alineación. Conserva una versión del original antes de combinar las formas.</li>
+          <li><strong>Integra las formas:</strong> convierte las formas necesarias a trayectos y prueba una unión para conectar visualmente el cuerpo y el elemento superior.</li>
+          <li><strong>Representa una abertura</strong> como ejercicio de diferencia entre trayectos. Revisa el orden de las formas y confirma que se ve el hueco en pantalla.</li>
+          <li><strong>Ajusta un contorno</strong> con la herramienta de nodos. Si usas texto, conserva una copia editable y convierte solo la copia que quieras modificar como trayecto.</li>
+          <li><strong>Guarda el resultado</strong> como `05-llavero-personalizado.svg`. Añade una nota en tu entrega: «diseño didáctico pendiente de revisión técnica».</li>
+        </ol>
+      </section>
+
+      <figure class="cf-panel">
+        <img src="../../recursos/svg/05-llavero-practica.svg" alt="Plantilla didáctica de llavero con un aro representado y el texto editable Tu diseño">
+        <figcaption>Plantilla original para explorar formas y personalización. No es un plano ni una captura de Inkscape.</figcaption>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/05-llavero-practica.svg" download>Descargar plantilla didáctica SVG</a>
+      </figure>
+
+      <aside class="cf-alert cf-alert--warning">
+        <strong>Importante:</strong> esta es una práctica digital. El recurso no tiene dimensiones ni parámetros de fabricación y no está validado para máquinas. La revisión de cualquier diseño para una posible fabricación corresponde al personal técnico habilitado.
+      </aside>
+
+      <section class="cf-panel">
+        <h2>Comprobación final</h2>
+        <fieldset>
+          <legend>Antes de entregar tu archivo digital:</legend>
+          <label><input type="checkbox"> El SVG se abre y conserva sus objetos vectoriales.</label>
+          <label><input type="checkbox"> El diseño incluye una personalización propia y una silueta legible.</label>
+          <label><input type="checkbox"> La abertura se ve como un hueco y el contorno se puede revisar con nodos.</label>
+          <label><input type="checkbox"> He indicado que no es un archivo validado para fabricación.</label>
+        </fieldset>
+      </section>
+
+      <nav class="cf-nav cf-nav--horizontal" aria-label="Finalizar la experiencia">
+        <a class="cf-button cf-button--secondary" href="../booleanas-nodos/index.html">← Anterior: Operaciones booleanas</a>
+        <a class="cf-button cf-button--primary" href="../../inicio.html">Volver al taller</a>
+      </nav>
+    </div>
+  </main>
+  </div>
+</body>
+</html>

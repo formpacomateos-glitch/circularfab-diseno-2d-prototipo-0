@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Limpiar y simplificar vectores · Práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 2 · Actividad práctica 3 de 5</span></span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la experiencia">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos PNG y SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Actividad práctica 3 de 5</span>
+    <section class="cf-panel">
+      <h1>Limpiar y simplificar vectores</h1>
+      <p><strong>Objetivo:</strong> revisar los componentes de un trazado y simplificar una copia sin perder la forma que quieres conservar.</p>
+      <p><strong>Resultado esperado:</strong> un SVG de trabajo con decisiones de limpieza comprobables y el original preservado.</p>
+    </section>
+
+    <ol>
+      <li><strong>Importa la imagen PNG</strong> y aplica un trazado de una pasada, como en la experiencia anterior. Guarda el documento como una copia de trabajo.</li>
+      <li><strong>Duplica el vector</strong> para poder comparar antes y después. Si el trazado está agrupado, desagrupa solo la copia cuando necesites seleccionar sus piezas por separado.</li>
+      <li><strong>Inspecciona los detalles.</strong> Compara la copia con el PNG y localiza puntos o formas separadas. Decide si cada elemento es intencional antes de borrarlo.</li>
+      <li><strong>Retira únicamente lo que hayas decidido.</strong> Selecciona esos objetos en la copia y elimínalos. Si una forma aislada forma parte del diseño, consérvala.</li>
+      <li><strong>Reduce nodos con cuidado.</strong> Duplica el trayecto, selecciona la copia y aplica <em>Trayecto &gt; Simplificar</em> una vez. Compara el contorno; usa deshacer si la silueta cambia demasiado.</li>
+      <li><strong>Revisa con la herramienta de nodos.</strong> Ajusta manualmente solo los puntos que necesites y guarda ambas versiones en el SVG para documentar la comparación.</li>
+    </ol>
+
+    <figure class="cf-panel">
+      <img src="../../recursos/png/limpieza-vectores.png" alt="Estrella amarilla y puntos separados para decidir qué detalles conservar">
+      <figcaption>El ejemplo contiene puntos deliberados: úsalos para practicar la revisión, no como una lista automática de errores.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/limpieza-vectores.png" download>Descargar PNG de partida</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/limpieza-vectores.svg" download>Descargar ejemplo SVG editable</a>
+      </div>
+    </figure>
+
+    <aside class="cf-alert cf-alert--warning">
+      Simplificar puede cambiar el dibujo. Trabaja sobre duplicados y compara el resultado en pantalla. La limpieza de este ejercicio no certifica el archivo para fabricación.
+    </aside>
+
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de continuar:</legend>
+        <label><input type="checkbox"> He conservado el PNG y el vector original.</label>
+        <label><input type="checkbox"> He decidido qué formas separadas conservar según el diseño.</label>
+        <label><input type="checkbox"> He comparado el trayecto antes y después de simplificar.</label>
+        <label><input type="checkbox"> El resultado sigue siendo editable y mantiene la forma elegida.</label>
+      </fieldset>
+    </section>
+
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación de experiencias">
+      <a class="cf-button cf-button--secondary" href="../vectorizar-imagenes/index.html">← Anterior: vectorizar imágenes</a>
+      <a class="cf-button cf-button--primary" href="../siluetas-plantillas/inicio.html">Siguiente: crear una plantilla →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

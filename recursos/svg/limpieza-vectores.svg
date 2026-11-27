@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Referencia de limpieza: estrella con ruido intencional</title>
+  <desc>Una forma principal acompañada por puntos separados para decidir qué conservar al limpiar un vector.</desc>
+  <rect width="1200" height="800" rx="40" fill="#fff"/>
+  <path d="m560 180 58 154 164 8-127 105 42 160-137-88-137 88 42-160-127-105 164-8z" fill="#f3c45f" stroke="#173b32" stroke-linejoin="round" stroke-width="20"/>
+  <g fill="#173b32">
+    <circle cx="335" cy="240" r="12"/><circle cx="840" cy="260" r="9"/>
+    <circle cx="900" cy="500" r="14"/><circle cx="300" cy="560" r="8"/>
+    <path d="m835 620 16 28-32 0z"/><path d="m405 680 12 20-24 0z"/>
+  </g>
+  <path d="M788 190h72M824 154v72" stroke="#72bd8b" stroke-linecap="round" stroke-width="14"/>
+</svg>

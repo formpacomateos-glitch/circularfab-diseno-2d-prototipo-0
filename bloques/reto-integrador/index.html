@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reto integrador: IA e Inkscape · Práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+  <script src="../../assets/js/copy-prompts.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 2 · Actividad práctica 5 de 5</span></span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación del reto">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" aria-current="page">Reto</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos PNG y SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--success">Reto integrador · Actividad práctica 5 de 5</span>
+    <section class="cf-panel">
+      <h1>Crea un diseño personalizado mediante IA e Inkscape</h1>
+      <p><strong>Objetivo:</strong> combinar una idea personal con una imagen de partida y recursos vectoriales editables.</p>
+      <p><strong>Resultado esperado:</strong> un SVG que puedas volver a editar y una previsualización PNG, ambos pendientes de revisión técnica.</p>
+    </section>
+
+    <section class="cf-panel">
+      <h2>Prompt opcional para crear una imagen</h2>
+      <p>Sustituye <code>[tema]</code> por un motivo general, como naturaleza, música o geometría. No uses nombres, datos personales ni imágenes de otras personas.</p>
+      <pre id="prompt-reto">Ilustración vectorial plana sobre [tema], con un motivo principal centrado, formas cerradas y pocos detalles. Combina una silueta sencilla con dos formas geométricas complementarias, colores planos de alto contraste y fondo blanco. Sin texto, letras, logotipos, marcas, degradados, sombras ni marca de agua.</pre>
+      <button class="cf-button cf-button--secondary" type="button" data-copy-target="prompt-reto" data-copy-feedback="feedback-reto">Copiar prompt</button>
+      <p id="feedback-reto" aria-live="polite"></p>
+    </section>
+
+    <ol>
+      <li><strong>Elige el punto de partida.</strong> Usa un generador opcional con las precauciones de la experiencia 1 o descarga el PNG local de este reto.</li>
+      <li><strong>Importa la imagen en Inkscape</strong> y vectoriza una copia. Conserva la imagen original para comparar y vuelve a la experiencia de limpieza si hace falta.</li>
+      <li><strong>Personaliza el vector.</strong> Añade una o dos formas creadas en Inkscape, cambia la composición y mantén una versión de respaldo antes de unir o restar objetos.</li>
+      <li><strong>Organiza el documento.</strong> Conserva el SVG editable, separa o nombra las partes que quieras revisar y guarda el archivo con un nombre propio.</li>
+      <li><strong>Exporta una previsualización PNG</strong> desde la opción de exportación de Inkscape. La imagen sirve para presentar la idea; el SVG es el archivo editable.</li>
+      <li><strong>Etiqueta la entrega</strong> como «propuesta didáctica pendiente de revisión técnica». No añadas instrucciones para operar una máquina.</li>
+    </ol>
+
+    <figure class="cf-panel">
+      <img src="../../recursos/png/reto-integrador.png" alt="Paisaje original con montañas geométricas, sol y una hoja">
+      <figcaption>Imagen original local para completar el reto sin IA. Puedes modificar su composición o usarla solo como referencia.</figcaption>
+      <div>
+        <a class="cf-button cf-button--secondary" href="../../recursos/png/reto-integrador.png" download>Descargar PNG de partida</a>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/reto-integrador.svg" download>Descargar ejemplo SVG editable</a>
+      </div>
+    </figure>
+
+    <aside class="cf-alert cf-alert--warning">
+      No introduzcas datos personales en servicios de IA. La previsualización y el SVG no están validados para fabricación; cualquier evaluación para uso físico corresponde al personal técnico habilitado.
+    </aside>
+
+    <section class="cf-panel">
+      <h2>Comprobación final de la experiencia 2</h2>
+      <fieldset>
+        <legend>Antes de cerrar:</legend>
+        <label><input type="checkbox"> He conservado el PNG de origen y un SVG editable.</label>
+        <label><input type="checkbox"> Puedo seleccionar y modificar las formas vectoriales por separado.</label>
+        <label><input type="checkbox"> He exportado una previsualización PNG y comprobado que se abre.</label>
+        <label><input type="checkbox"> He indicado que mi propuesta requiere revisión técnica y no está validada para fabricar.</label>
+      </fieldset>
+    </section>
+
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Finalizar la experiencia 2">
+      <a class="cf-button cf-button--secondary" href="../siluetas-plantillas/index.html">← Anterior: siluetas y plantillas</a>
+      <a class="cf-button cf-button--primary" href="../../inicio.html">Volver al taller</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>

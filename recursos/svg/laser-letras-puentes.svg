@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130mm" height="90mm" viewBox="0 0 130 90" role="img" aria-labelledby="title desc">
+  <title id="title">Letra O stencil con puentes visuales</title>
+  <desc id="desc">Anillo, centro y dos puentes superpuestos para mostrar la idea de una isla conectada. Es una composición didáctica que debe convertirse en geometría continua y revisarse técnicamente.</desc>
+  <ellipse cx="65" cy="45" rx="43" ry="34" fill="#185b78"/>
+  <ellipse cx="65" cy="45" rx="24" ry="19" fill="#ffffff"/>
+  <rect x="47" y="40" width="36" height="10" rx="2" fill="#185b78"/>
+  <path d="M105 69h12" stroke="#62a0b7" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="123" cy="69" r="2" fill="#62a0b7"/>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="160mm" height="110mm" viewBox="0 0 160 110">
+  <title>Plantilla de marcas de registro</title>
+  <rect x="0" y="0" width="160" height="110" fill="#ffffff"/>
+  <g inkscape:groupmode="layer" inkscape:label="Marco de referencia" id="marco">
+    <rect x="12" y="12" width="136" height="80" rx="4" fill="none" stroke="#10243a" stroke-width="0.45"/>
+    <text x="80" y="8" text-anchor="middle" font-family="sans-serif" font-size="4" fill="#10243a">MARCO DE REFERENCIA</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Marcas de registro" id="registro">
+    <g stroke="#32855a" stroke-width="0.5">
+      <line x1="18" y1="24" x2="26" y2="24"/><line x1="22" y1="20" x2="22" y2="28"/>
+      <line x1="134" y1="24" x2="142" y2="24"/><line x1="138" y1="20" x2="138" y2="28"/>
+      <line x1="18" y1="80" x2="26" y2="80"/><line x1="22" y1="76" x2="22" y2="84"/>
+      <line x1="134" y1="80" x2="142" y2="80"/><line x1="138" y1="76" x2="138" y2="84"/>
+    </g>
+    <rect x="42" y="34" width="76" height="36" fill="#f1f5f9" stroke="#0f766e" stroke-width="0.35" stroke-dasharray="1.8 1.2"/>
+    <text x="80" y="55" text-anchor="middle" font-family="sans-serif" font-size="4" fill="#0f766e">Área de diseño</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Notas" id="notas">
+    <line x1="12" y1="100" x2="148" y2="100" stroke="#cbd5e1" stroke-width="0.35"/>
+    <text x="12" y="107" font-family="sans-serif" font-size="3.5" fill="#587082">Comprobación visual: posición, proporción y orientación documentada.</text>
+  </g>
+</svg>

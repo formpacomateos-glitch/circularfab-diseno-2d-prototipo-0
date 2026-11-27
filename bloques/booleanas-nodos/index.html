@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Operaciones booleanas y edición de nodos · Diseño 2D</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="inicio.html" aria-label="Inicio de la experiencia">
+      <img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB">
+      <span class="cf-brand__copy">
+        <span class="cf-brand__title">Circular FAB</span>
+        <span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 1 · Actividad práctica 4 de 5</span>
+      </span>
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la experiencia">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+      <a class="cf-nav__link" href="recursos/index.html">Recursos SVG</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span>
+      <span data-theme-label>Modo dark</span>
+    </button>
+  </header>
+
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Actividad práctica 4 de 5 · Edición</span>
+    <section class="cf-panel">
+      <h1>Operaciones booleanas y edición de nodos</h1>
+      <p><strong>Objetivo práctico:</strong> unir y recortar formas, y después ajustar con precisión algunos nodos del resultado.</p>
+      <p><strong>Resultado esperado:</strong> un SVG con una forma compuesta y un hueco visible, editable como trayecto.</p>
+    </section>
+
+    <div>
+      <section class="cf-panel">
+        <h2>Qué vas a hacer</h2>
+        <ol>
+          <li><strong>Abre el SVG de práctica</strong> y guárdalo como copia. Conserva los objetos originales para poder repetir una operación.</li>
+          <li><strong>Prepara una unión:</strong> selecciona dos formas que se solapen y conviértelas a trayecto desde «Trayecto &gt; Objeto a trayecto» si la operación no está disponible.</li>
+          <li><strong>Une las formas</strong> con «Trayecto &gt; Unión». El resultado es una forma combinada; la copia original te permite comparar el cambio.</li>
+          <li><strong>Prepara una diferencia:</strong> usa otra copia, coloca la forma que recorta encima de la forma base y selecciona ambas. Aplica «Trayecto &gt; Diferencia» para sustraer la forma superior.</li>
+          <li><strong>Ajusta nodos:</strong> selecciona un trayecto, activa la herramienta de nodos y mueve un nodo para cambiar la curva. Deshaz el cambio si deforma demasiado la silueta.</li>
+          <li><strong>Guarda el SVG</strong> y comprueba la unión y el hueco en la vista normal del documento.</li>
+        </ol>
+      </section>
+
+      <figure class="cf-panel">
+        <img src="../../recursos/svg/04-booleanas-nodos.svg" alt="Diagrama original de dos formas solapadas y resultados conceptuales de unión y diferencia">
+        <figcaption>El diagrama representa las operaciones como conceptos visuales; no contiene especificaciones de corte.</figcaption>
+        <a class="cf-button cf-button--secondary" href="../../recursos/svg/04-booleanas-nodos.svg" download>Descargar formas SVG para booleanas</a>
+      </figure>
+
+      <aside class="cf-alert cf-alert--info">
+        <strong>Idea clave:</strong> la unión combina áreas; la diferencia resta la forma superior de la inferior. El orden de apilado importa. Practica sobre copias para conservar el original.
+      </aside>
+
+      <section class="cf-panel">
+        <h2>Comprobación final</h2>
+        <fieldset>
+          <legend>Comprueba el resultado en el documento:</legend>
+          <label><input type="checkbox"> La unión forma una sola silueta visible.</label>
+          <label><input type="checkbox"> La diferencia crea el hueco esperado en pantalla.</label>
+          <label><input type="checkbox"> Puedo seleccionar y ajustar nodos del trayecto resultante.</label>
+        </fieldset>
+      </section>
+
+      <nav class="cf-nav cf-nav--horizontal" aria-label="Continuar la experiencia">
+        <a class="cf-button cf-button--secondary" href="../textos-trayectos/index.html">← Anterior: Textos y trayectos</a>
+        <a class="cf-button cf-button--primary" href="../reto-llavero/inicio.html">Siguiente: Reto del llavero →</a>
+      </nav>
+    </div>
+  </main>
+  </div>
+</body>
+</html>

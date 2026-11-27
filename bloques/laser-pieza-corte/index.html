@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diseña una pieza para corte láser · Actividad práctica</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/js/theme-toggle.js" defer></script>
+</head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html"><img class="cf-brand__logo" src="../../assets/branding/logo-circular-fab.png" alt="Circular FAB"><span class="cf-brand__copy"><span class="cf-brand__title">Diseño 2D</span><span class="cf-brand__meta">Diseño 2D para la Fabricación Digital 2027 · Experiencia 4 · Actividad práctica 1 de 5</span></span></a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación de la actividad práctica">
+      <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Taller</a>
+      <a class="cf-nav__link" href="inicio.html">Objetivo</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navAula" aria-current="page">Actividad práctica</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false"><span data-theme-icon aria-hidden="true">&#9790;</span><span data-theme-label>Modo dark</span></button>
+  </header>
+  <main class="aula-layout" aria-label="Aula de la actividad">
+    <span class="cf-chip cf-chip--accent">Experiencia 4 · Actividad práctica 1 de 5</span>
+    <section class="cf-panel">
+      <h1>Diseña una pieza para corte láser</h1>
+      <p><strong>Reto:</strong> crea una placa sencilla, define su tamaño en el documento y revisa que cada contorno sea una forma cerrada.</p>
+    </section>
+    <ol>
+      <li><strong>Abre el ejemplo y guarda una copia.</strong> Conserva el SVG original sin cambios para poder comparar.</li>
+      <li><strong>Declara la escala digital.</strong> En las propiedades del documento selecciona milímetros y define el tamaño que necesita tu diseño. Trabajar a escala 1:1 significa que las dimensiones del documento representan las dimensiones digitales declaradas; no confirma que el diseño sea fabricable.</li>
+      <li><strong>Personaliza la silueta.</strong> Ajusta la forma exterior y añade únicamente los detalles necesarios. Mantén las formas seleccionables y evita duplicar contornos al reorganizar objetos.</li>
+      <li><strong>Revisa los cierres.</strong> Selecciona cada forma y comprueba que no quedan extremos abiertos. Usa la vista de contorno para localizar trazos superpuestos y corrige solo sobre una copia.</li>
+      <li><strong>Guarda el resultado</strong> como SVG editable. Añade una nota con las dimensiones declaradas y las preguntas que debe resolver el personal técnico.</li>
+    </ol>
+    <figure class="cf-panel">
+      <img src="../../recursos/svg/laser-pieza-corte.svg" alt="Ejemplo de una placa con contorno exterior y un orificio representado como forma cerrada">
+      <figcaption>Las dimensiones del ejemplo son didácticas. La vista del SVG no valida material, detalle mínimo ni proceso.</figcaption>
+      <a class="cf-button cf-button--secondary" href="../../recursos/svg/laser-pieza-corte.svg" download>Descargar ejemplo SVG</a>
+    </figure>
+    <section class="cf-panel">
+      <h2>Comprobación</h2>
+      <fieldset>
+        <legend>Antes de cerrar la actividad práctica:</legend>
+        <label><input type="checkbox"> El documento declara sus unidades y dimensiones en milímetros.</label>
+        <label><input type="checkbox"> La silueta y los detalles previstos tienen contornos cerrados.</label>
+        <label><input type="checkbox"> He revisado si hay líneas duplicadas y guardado una copia editable.</label>
+        <label><input type="checkbox"> He identificado el archivo como propuesta pendiente de revisión técnica.</label>
+      </fieldset>
+    </section>
+    <aside class="cf-alert cf-alert--warning">No se incluyen operaciones, ajustes ni parámetros de maquinaria. No uses esta plantilla para fabricar sin la revisión del personal técnico habilitado.</aside>
+    <nav class="cf-nav cf-nav--horizontal" aria-label="Navegación entre actividades prácticas">
+      <a class="cf-button cf-button--secondary" href="../../inicio.html">← Volver a Experiencias</a>
+      <a class="cf-button cf-button--primary" href="../laser-placa-personalizada/inicio.html">Siguiente actividad práctica →</a>
+    </nav>
+  </main>
+  </div>
+</body>
+</html>
